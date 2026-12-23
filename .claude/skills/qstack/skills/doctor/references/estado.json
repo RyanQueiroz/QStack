@@ -1,0 +1,895 @@
+{
+  "rodada": "2026-12-22",
+  "artigos": {
+    "https://claude.dev/blog/getting-the-most-out-of-opus-5-6": {
+      "data": "2026-12-21",
+      "titulo": "Getting the most out of Opus 5.6",
+      "hash": "593c7a6e8553bf97"
+    },
+    "https://claude.dev/blog/rethinking-claude-code-best-practices": {
+      "data": "2026-12-16",
+      "titulo": "Rethinking Claude Code best practices",
+      "hash": "cd4e7d8387e66f83"
+    },
+    "https://claude.dev/blog/unhobbling-agent-harnesses": {
+      "data": "2026-12-08",
+      "titulo": "Unhobbling agent harnesses",
+      "hash": "53a6d8de98ea222c"
+    },
+    "https://claude.dev/blog/our-prs-doubled-every-45-days": {
+      "data": "2026-12-08",
+      "titulo": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "hash": "9646cb691920ae9e"
+    },
+    "https://claude.dev/blog/the-work-after-you-open-a-pr": {
+      "data": "2026-11-24",
+      "titulo": "A practical guide to shipping with Claude Code",
+      "hash": "f09f9c3ea44d3237"
+    },
+    "https://claude.dev/blog/chaos-loop-claude-docs-launch": {
+      "data": "2026-11-17",
+      "titulo": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
+      "hash": "2d25b4f8d4f8f8ea"
+    },
+    "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification": {
+      "data": "2026-11-16",
+      "titulo": "How the Claude Code team thinks about verification",
+      "hash": "cce16813cf59d523"
+    },
+    "https://claude.dev/blog/which-claude-model-should-you-build-with": {
+      "data": "2026-11-09",
+      "titulo": "Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku",
+      "hash": "b355f4fed4e1ec22"
+    },
+    "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2": {
+      "data": "2026-11-09",
+      "titulo": "Safely scaling multi-agent teams with Claude Fable 5.2",
+      "hash": "dcebbf57fac0ba71"
+    },
+    "https://www.anthropic.com/engineering/migrating-api-to-rust": {
+      "data": "2026-11-25",
+      "titulo": "Migrating our Messages API to Rust",
+      "hash": "bd6268f6484f8a21"
+    },
+    "https://www.anthropic.com/engineering/building-strong-safety-evaluations": {
+      "data": "2026-11-13",
+      "titulo": "Building strong safety evaluations",
+      "hash": "be56fa0bb9d0578c"
+    },
+    "https://www.anthropic.com/engineering/components-of-agent-memory": {
+      "data": "2026-11-06",
+      "titulo": "The components of agent memory",
+      "hash": "cf49a5c828570e26"
+    }
+  },
+  "paginas": {
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices": {
+      "(abertura)": {
+        "hash": "15fca814c975aca3",
+        "mudou": null
+      },
+      "Model-specific guidance": {
+        "hash": "da8306fc27bd915a",
+        "mudou": null
+      },
+      "General principles": {
+        "hash": "501009049e81eea7",
+        "mudou": null
+      },
+      "Be clear and direct": {
+        "hash": "0d8b1526385068cc",
+        "mudou": null
+      },
+      "Add context to improve performance": {
+        "hash": "0ad4bf0aa6184fc7",
+        "mudou": null
+      },
+      "Use examples effectively": {
+        "hash": "6bebdc861b3dee35",
+        "mudou": null
+      },
+      "Structure prompts with XML tags": {
+        "hash": "b1d01aa9ff218e21",
+        "mudou": null
+      },
+      "Give Claude a role": {
+        "hash": "6d816f07a23d4d2a",
+        "mudou": null
+      },
+      "Long context prompting": {
+        "hash": "2b0e9e37baa87321",
+        "mudou": null
+      },
+      "Model self-knowledge": {
+        "hash": "02f83af45bcd777e",
+        "mudou": null
+      },
+      "Output and formatting": {
+        "hash": "e3b0c44298fc1c14",
+        "mudou": null
+      },
+      "Communication style and verbosity": {
+        "hash": "3dd1c9eb5a38e880",
+        "mudou": null
+      },
+      "Control the format of responses": {
+        "hash": "263a2853579dc79e",
+        "mudou": null
+      },
+      "LaTeX output": {
+        "hash": "1ddd700d5c7a0e2d",
+        "mudou": null
+      },
+      "Document creation": {
+        "hash": "378395f7de57219e",
+        "mudou": null
+      },
+      "Migrating away from prefilled responses": {
+        "hash": "80f80a3686c14047",
+        "mudou": null
+      },
+      "Tool use": {
+        "hash": "e3b0c44298fc1c14",
+        "mudou": null
+      },
+      "Tool usage": {
+        "hash": "df2ccad4a96943f1",
+        "mudou": null
+      },
+      "Optimize parallel tool calling": {
+        "hash": "ca4e78e3e3a3765a",
+        "mudou": null
+      },
+      "Thinking and reasoning": {
+        "hash": "e3b0c44298fc1c14",
+        "mudou": null
+      },
+      "Overthinking and excessive thoroughness": {
+        "hash": "b209138eb617f588",
+        "mudou": null
+      },
+      "Leverage thinking and interleaved thinking capabilities": {
+        "hash": "e653572c8976a79a",
+        "mudou": null
+      },
+      "Agentic systems": {
+        "hash": "e3b0c44298fc1c14",
+        "mudou": null
+      },
+      "Long-horizon reasoning and state tracking": {
+        "hash": "a496654bef5730e6",
+        "mudou": null
+      },
+      "Balancing autonomy and safety": {
+        "hash": "25d6148c0a5c8b41",
+        "mudou": null
+      },
+      "Payments, account numbers, and financial records": {
+        "hash": "73afe995a6538433",
+        "mudou": null
+      },
+      "Research and information gathering": {
+        "hash": "4f688a8f29515cda",
+        "mudou": null
+      },
+      "Subagent orchestration": {
+        "hash": "dfb2dbeb04fae6ce",
+        "mudou": null
+      },
+      "Chain complex prompts": {
+        "hash": "60048ffb2f01c6a6",
+        "mudou": null
+      },
+      "Reduce file creation in agentic coding": {
+        "hash": "9f7c1c7a0166fd8b",
+        "mudou": null
+      },
+      "Overeagerness": {
+        "hash": "5edc06363bd88875",
+        "mudou": null
+      },
+      "Avoid focusing on passing tests and hardcoding": {
+        "hash": "b4a90e6dcdfb0126",
+        "mudou": null
+      },
+      "Minimizing hallucinations in agentic coding": {
+        "hash": "31e16f380989cde8",
+        "mudou": null
+      },
+      "Capability-specific tips": {
+        "hash": "e3b0c44298fc1c14",
+        "mudou": null
+      },
+      "Improved vision capabilities": {
+        "hash": "f51f1d91ed808ff9",
+        "mudou": null
+      },
+      "Frontend design": {
+        "hash": "f4f92e1c5184f7d9",
+        "mudou": null
+      },
+      "Medication dosing": {
+        "hash": "d24f0fffde57fa95",
+        "mudou": null
+      },
+      "Migration considerations": {
+        "hash": "438f9e33d485547a",
+        "mudou": null
+      },
+      "Next steps": {
+        "hash": "7ffc9239f1cf2f45",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5": {
+      "(abertura)": {
+        "hash": "6232fe3c941b5475",
+        "mudou": null
+      },
+      "Capability improvements": {
+        "hash": "6d8a6055ccdecbb6",
+        "mudou": null
+      },
+      "Longer turns by default": {
+        "hash": "6d7a3c402dc2e470",
+        "mudou": null
+      },
+      "Consider all effort levels": {
+        "hash": "67289ecdb7405861",
+        "mudou": null
+      },
+      "Strong instruction following": {
+        "hash": "6c91ca6987cbf83a",
+        "mudou": null
+      },
+      "Ground progress claims during long runs": {
+        "hash": "313dd6581d5e0573",
+        "mudou": null
+      },
+      "State the boundaries": {
+        "hash": "d72b8073cfd56ff9",
+        "mudou": null
+      },
+      "Parallel subagents": {
+        "hash": "847b54fd5aa8aa93",
+        "mudou": null
+      },
+      "Construct a memory system": {
+        "hash": "96d1c84e27d25a71",
+        "mudou": null
+      },
+      "Rare cases of early stopping": {
+        "hash": "91887d0b858f7585",
+        "mudou": null
+      },
+      "Rare cases of context-budget concern": {
+        "hash": "610291c41fcd0016",
+        "mudou": null
+      },
+      "Give the reason, not only the request": {
+        "hash": "2f38af2d15359801",
+        "mudou": null
+      },
+      "Readability when communicating with the user": {
+        "hash": "91223b2e77dce943",
+        "mudou": null
+      },
+      "Create a send-to-user tool": {
+        "hash": "bbd0b1de6017d932",
+        "mudou": null
+      },
+      "Recommended scaffolding changes": {
+        "hash": "18b01043ebb58364",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1": {
+      "(abertura)": {
+        "hash": "e56435c73926b465",
+        "mudou": null
+      },
+      "Consider all effort levels": {
+        "hash": "ca2ec134bee1e37a",
+        "mudou": null
+      },
+      "Ask for user-facing progress updates": {
+        "hash": "fab96d16e0f92e5c",
+        "mudou": null
+      },
+      "Batch independent tool calls in agent loops": {
+        "hash": "a740282c6fed2498",
+        "mudou": null
+      },
+      "Keep the conversation history append-only": {
+        "hash": "6dddb8d732ae6538",
+        "mudou": null
+      },
+      "Writing density": {
+        "hash": "efbae22f66f331fb",
+        "mudou": null
+      },
+      "Formatting in chat": {
+        "hash": "e20ef75dc7fe70af",
+        "mudou": null
+      },
+      "Quoting retrieved sources": {
+        "hash": "9378e077c36fc11e",
+        "mudou": null
+      },
+      "Finish the whole task": {
+        "hash": "7986d92dd74ec5d6",
+        "mudou": null
+      },
+      "Tell the model what to preserve in compaction summaries": {
+        "hash": "2d5986e3c0ba1073",
+        "mudou": null
+      },
+      "Keep changes and tests to what the task asks for": {
+        "hash": "f86e3811d835515c",
+        "mudou": null
+      },
+      "Search triggering at low effort": {
+        "hash": "ce1db9cf1e05c4a8",
+        "mudou": null
+      },
+      "Reduce safeguard false positives": {
+        "hash": "b991ff9508030970",
+        "mudou": null
+      },
+      "Prefer targeted edits over whole-file rewrites": {
+        "hash": "21a7106d58131dc7",
+        "mudou": null
+      },
+      "Leave room for long outputs at xhigh and max effort": {
+        "hash": "34b93e06c3e87ac3",
+        "mudou": null
+      },
+      "Let the lead agent keep working while subagents run": {
+        "hash": "0efc05a7260d304a",
+        "mudou": null
+      },
+      "Give vision work tools to crop and zoom": {
+        "hash": "a09371a64b56483b",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2": {
+      "(abertura)": {
+        "hash": "fc8470fe17862e47",
+        "mudou": null
+      },
+      "Calibrate effort": {
+        "hash": "4e97b1376565e38d",
+        "mudou": null
+      },
+      "Finish the whole task": {
+        "hash": "adec8601eb4597f9",
+        "mudou": null
+      },
+      "Approvals": {
+        "hash": "9c5474745363243e",
+        "mudou": null
+      },
+      "Say who owns the code": {
+        "hash": "7aace3194a1ed4c0",
+        "mudou": null
+      },
+      "Keep users informed during long turns": {
+        "hash": "b08b71c2e36e5b3d",
+        "mudou": null
+      },
+      "Modify your harness": {
+        "hash": "ae44f108923fd89e",
+        "mudou": null
+      },
+      "Signal intent": {
+        "hash": "08237581a5d4ccf9",
+        "mudou": null
+      },
+      "Update system prompt instructions": {
+        "hash": "00c0b3e861df7f0a",
+        "mudou": null
+      },
+      "Set expectations for subagents": {
+        "hash": "45c9d6db94b89a47",
+        "mudou": null
+      },
+      "Keep caution from piling up": {
+        "hash": "d15075cb5e61f5e7",
+        "mudou": null
+      },
+      "Review prompts and harnesses designed for earlier models": {
+        "hash": "543c52fd2e3b349f",
+        "mudou": null
+      },
+      "Make reports easy to follow": {
+        "hash": "991800c4b4149e98",
+        "mudou": null
+      },
+      "Safeguard refusals": {
+        "hash": "a9824a2f5d8bc067",
+        "mudou": null
+      },
+      "Where to start": {
+        "hash": "d055d8f45051e4c4",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5": {
+      "(abertura)": {
+        "hash": "103ce89f505fc690",
+        "mudou": null
+      },
+      "Use effort to control thinking": {
+        "hash": "ddb1e092120efd17",
+        "mudou": null
+      },
+      "Accurate search results": {
+        "hash": "47330bebe75c04c0",
+        "mudou": null
+      },
+      "Use adaptive thinking with JSON output and your own tools": {
+        "hash": "3f5a983a3dd6965f",
+        "mudou": null
+      },
+      "Prevent early stopping in long agent prompts": {
+        "hash": "9489fd6aa29a2d2b",
+        "mudou": null
+      },
+      "Tell coding agents to verify their changes": {
+        "hash": "6e89b5de475c1528",
+        "mudou": null
+      },
+      "Mid-turn user messages": {
+        "hash": "94031834eca486de",
+        "mudou": null
+      },
+      "Keep chatbots to their system prompt": {
+        "hash": "1e9582570db50c94",
+        "mudou": null
+      },
+      "Keep reasoning out of user-facing text": {
+        "hash": "dcca6b9b14ffdb83",
+        "mudou": null
+      },
+      "Safeguard refusals": {
+        "hash": "8a7059269dbe1483",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-4-8": {
+      "(abertura)": {
+        "hash": "36d73282869ab50f",
+        "mudou": null
+      },
+      "Response length and verbosity": {
+        "hash": "a2797133b6f4db98",
+        "mudou": null
+      },
+      "Calibrating effort and thinking depth": {
+        "hash": "b57b795fe4ee9f22",
+        "mudou": null
+      },
+      "Tool use triggering": {
+        "hash": "b37b7198400c6271",
+        "mudou": null
+      },
+      "User-facing progress updates": {
+        "hash": "ad717a75f6ea7539",
+        "mudou": null
+      },
+      "More literal instruction following": {
+        "hash": "29a03d6129efee24",
+        "mudou": null
+      },
+      "Tone and writing style": {
+        "hash": "c25f2512dc802856",
+        "mudou": null
+      },
+      "Controlling subagent spawning": {
+        "hash": "f5ab4f7b355e250f",
+        "mudou": null
+      },
+      "Design and frontend defaults": {
+        "hash": "142c3be28eb930d0",
+        "mudou": null
+      },
+      "Interactive coding products": {
+        "hash": "5a9acd1f43ee228c",
+        "mudou": null
+      },
+      "Code review harnesses": {
+        "hash": "f3318add64732630",
+        "mudou": null
+      },
+      "Computer use": {
+        "hash": "3d174a730579cc58",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5": {
+      "(abertura)": {
+        "hash": "8b31d5b313f71d14",
+        "mudou": null
+      },
+      "Capability improvements": {
+        "hash": "aef3f3fa5c6aeaa4",
+        "mudou": null
+      },
+      "Response length and verbosity": {
+        "hash": "51456a523fcd0a04",
+        "mudou": null
+      },
+      "User-facing progress updates": {
+        "hash": "aaf2c13ad352e6d0",
+        "mudou": null
+      },
+      "Written deliverable length": {
+        "hash": "a170d10411d3e488",
+        "mudou": null
+      },
+      "Task scope and over-verification": {
+        "hash": "394d02f667d4bc2d",
+        "mudou": null
+      },
+      "Controlling subagent spawning": {
+        "hash": "8e2b050bb7430fb2",
+        "mudou": null
+      },
+      "Self-correction": {
+        "hash": "121c116e6e54d8f2",
+        "mudou": null
+      },
+      "Running with thinking disabled": {
+        "hash": "c646bb09cda0d092",
+        "mudou": null
+      },
+      "Reasoning in the response": {
+        "hash": "df05a38ce6a656f6",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5": {
+      "(abertura)": {
+        "hash": "c5a09843554b5dac",
+        "mudou": null
+      },
+      "Capabilities relevant to prompting": {
+        "hash": "3e4904a4d7bd2b83",
+        "mudou": null
+      },
+      "Calibrate effort": {
+        "hash": "6776e05bc6496d69",
+        "mudou": null
+      },
+      "Prompts written for thinking disabled": {
+        "hash": "99d6dd2fd7606a84",
+        "mudou": null
+      },
+      "Unattended agentic runs": {
+        "hash": "a523513e5bc3d18e",
+        "mudou": null
+      },
+      "Safeguard refusals": {
+        "hash": "4c7120fb8d3cd6bb",
+        "mudou": null
+      },
+      "User-facing progress updates": {
+        "hash": "e0a3cbcf6ec86c7f",
+        "mudou": null
+      },
+      "Explore context in multiapp workflows": {
+        "hash": "5ca04be84f485994",
+        "mudou": null
+      },
+      "Time signals for multiagent harnesses": {
+        "hash": "e728b9a4b725b3d6",
+        "mudou": null
+      },
+      "Thinking instructions in chat system prompts": {
+        "hash": "15fba52821ff0b12",
+        "mudou": null
+      },
+      "Mark pasted text in user messages": {
+        "hash": "3638f7c0a47758d4",
+        "mudou": null
+      },
+      "Tools for complex visual inputs": {
+        "hash": "a293245e12c3b420",
+        "mudou": null
+      },
+      "Frontend design defaults": {
+        "hash": "dafbb59c2274b1bf",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6": {
+      "(abertura)": {
+        "hash": "3abf13ce687ee69b",
+        "mudou": null
+      },
+      "Where to start": {
+        "hash": "ac810a694cbd6c35",
+        "mudou": null
+      },
+      "Calibrate effort": {
+        "hash": "24af05dc5a74fefe",
+        "mudou": null
+      },
+      "Keep research focused": {
+        "hash": "3fb156b0de6ddab7",
+        "mudou": null
+      },
+      "Ask for progress updates": {
+        "hash": "c6358271d58f50e8",
+        "mudou": null
+      },
+      "Reduce unnecessary check-ins": {
+        "hash": "708e230bab7370df",
+        "mudou": null
+      },
+      "Speed up slow commands": {
+        "hash": "e4e0025a9c3f14e3",
+        "mudou": null
+      },
+      "Use the 1-hour cache for long commands": {
+        "hash": "22974b2ef731e2c7",
+        "mudou": null
+      },
+      "Leave room for compaction summaries": {
+        "hash": "68900f787a8a93a9",
+        "mudou": null
+      },
+      "Ask for full detail in written work": {
+        "hash": "a662fa86ecdf3db2",
+        "mudou": null
+      },
+      "Make writing easier to follow": {
+        "hash": "90434048b8e1e7cf",
+        "mudou": null
+      },
+      "Keep replies within a word limit": {
+        "hash": "d4f1c5d612f0c597",
+        "mudou": null
+      },
+      "Have the model work out calculations": {
+        "hash": "d81b24355ea98f58",
+        "mudou": null
+      },
+      "Keep quotes and code blocks under their bullets": {
+        "hash": "b689bcfd894285cf",
+        "mudou": null
+      },
+      "Ask for more polished visual work": {
+        "hash": "c586c166a7663c9f",
+        "mudou": null
+      },
+      "Ask for time estimates": {
+        "hash": "185489e64f9d1960",
+        "mudou": null
+      },
+      "Handle safeguard refusals": {
+        "hash": "7c2277e45b69db92",
+        "mudou": null
+      },
+      "Tell the model about a refusal": {
+        "hash": "4f35584bbd7db860",
+        "mudou": null
+      },
+      "More on Claude Opus 5.6": {
+        "hash": "ac7dc0f9ee05cb9c",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5": {
+      "(abertura)": {
+        "hash": "79ca2bea6f916dab",
+        "mudou": null
+      },
+      "Response length and verbosity": {
+        "hash": "59514faabb7b3b41",
+        "mudou": null
+      },
+      "Calibrating effort and thinking depth": {
+        "hash": "4430fa7870e79b5d",
+        "mudou": null
+      },
+      "Tool use triggering": {
+        "hash": "77c4ea5098e628a5",
+        "mudou": null
+      },
+      "User-facing progress updates": {
+        "hash": "e1b0dccc8b7dffa0",
+        "mudou": null
+      },
+      "More literal instruction following": {
+        "hash": "5dbb47f381f6499e",
+        "mudou": null
+      },
+      "Tone and writing style": {
+        "hash": "b2f6927516071588",
+        "mudou": null
+      },
+      "Design and frontend defaults": {
+        "hash": "4c996ba79c70ab61",
+        "mudou": null
+      },
+      "Interactive coding products": {
+        "hash": "51a94b128b90478e",
+        "mudou": null
+      },
+      "Code review harnesses": {
+        "hash": "f0e468c18855f51b",
+        "mudou": null
+      },
+      "Computer use": {
+        "hash": "63052efa60bf4209",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5": {
+      "(abertura)": {
+        "hash": "9c7d75743381d913",
+        "mudou": null
+      },
+      "Calibrate effort": {
+        "hash": "da935d9164144951",
+        "mudou": null
+      },
+      "Steer initiative and scope": {
+        "hash": "3c82ee5921185545",
+        "mudou": null
+      },
+      "Running without up-front thinking": {
+        "hash": "a40f28ad01ac5e53",
+        "mudou": null
+      },
+      "Reasoning tasks with JSON output": {
+        "hash": "88eb8e3da9782c91",
+        "mudou": null
+      },
+      "User-facing progress updates": {
+        "hash": "74acdce2ab56148e",
+        "mudou": null
+      },
+      "Show the model’s notes": {
+        "hash": "fec107c921a65043",
+        "mudou": null
+      },
+      "Send exact text through a tool": {
+        "hash": "84b642972b0be46a",
+        "mudou": null
+      },
+      "Ask for updates at set points": {
+        "hash": "be1fe16f0c0576b4",
+        "mudou": null
+      },
+      "Remind the model during long silences": {
+        "hash": "2db0ec0e3931de84",
+        "mudou": null
+      },
+      "Tool use in chat and knowledge work": {
+        "hash": "6220dc178446f2be",
+        "mudou": null
+      },
+      "Mid-turn user messages": {
+        "hash": "920ff9a0450533ff",
+        "mudou": null
+      },
+      "Verification on coding tasks": {
+        "hash": "0220f41b4455aabc",
+        "mudou": null
+      },
+      "Tolerant tool-call handling": {
+        "hash": "45058e40bf9a9c26",
+        "mudou": null
+      },
+      "Tools for complex visual inputs": {
+        "hash": "bf0ac46e5543e322",
+        "mudou": null
+      },
+      "Safeguard refusals": {
+        "hash": "270d22eae8108942",
+        "mudou": null
+      }
+    },
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6": {
+      "(abertura)": {
+        "hash": "0633944f678fcde5",
+        "mudou": null
+      },
+      "Where to start": {
+        "hash": "c2f2088e8c1d3d59",
+        "mudou": null
+      },
+      "Calibrate effort": {
+        "hash": "b8548afca6f7704c",
+        "mudou": null
+      },
+      "Migrate from thinking off": {
+        "hash": "100f07503ecb910f",
+        "mudou": null
+      },
+      "Reduce thinking": {
+        "hash": "57f078d25efc7874",
+        "mudou": null
+      },
+      "Speed up memory recall": {
+        "hash": "4ba70280336deb6a",
+        "mudou": null
+      },
+      "Show text before tool calls": {
+        "hash": "d94dedd111223d4f",
+        "mudou": null
+      },
+      "Limit questions and unrequested changes": {
+        "hash": "231c246dd313494d",
+        "mudou": null
+      },
+      "Limit long web research": {
+        "hash": "3b620b5b94e52f7d",
+        "mudou": null
+      },
+      "Reduce pauses in computer use": {
+        "hash": "a7a8a8289be38c9a",
+        "mudou": null
+      },
+      "Speed up webpage edits": {
+        "hash": "b93eae6c7cd02bc3",
+        "mudou": null
+      },
+      "Ask for progress updates": {
+        "hash": "b1295e1433e0dd64",
+        "mudou": null
+      },
+      "Ask for complete final reports": {
+        "hash": "0f05e63d5c673956",
+        "mudou": null
+      },
+      "Save progress to memory": {
+        "hash": "6833278020248ebb",
+        "mudou": null
+      },
+      "Use compaction on long tasks": {
+        "hash": "8cd499a680b73088",
+        "mudou": null
+      },
+      "Keep file paths in summaries": {
+        "hash": "9284ed444c2a1d3a",
+        "mudou": null
+      },
+      "Keep early details in summaries": {
+        "hash": "12e37c5bb907a998",
+        "mudou": null
+      },
+      "Hide summaries from end users": {
+        "hash": "76e5951dbe1e9b3f",
+        "mudou": null
+      },
+      "Reduce calls to removed tools": {
+        "hash": "babb69b86f4a277d",
+        "mudou": null
+      },
+      "Reinforce system prompt rules": {
+        "hash": "03c35f1559cb65f0",
+        "mudou": null
+      },
+      "Restore missing citations": {
+        "hash": "11f0a6073d03a02f",
+        "mudou": null
+      },
+      "Review formatting instructions": {
+        "hash": "f3d9b30007d4ebe9",
+        "mudou": null
+      },
+      "Handle safeguard refusals": {
+        "hash": "986437e65249db3d",
+        "mudou": null
+      },
+      "More on Claude Sonnet 5.6": {
+        "hash": "4bd4ad614a578db0",
+        "mudou": null
+      }
+    }
+  }
+}
