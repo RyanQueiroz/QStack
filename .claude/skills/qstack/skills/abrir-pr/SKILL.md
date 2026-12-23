@@ -21,7 +21,7 @@ Rode o lint, os tipos e os testes da área mexida, se ainda não rodaram depois 
 
 ## O PR
 
-- O branch sai do branch de destino atualizado, e cada PR traz uma tarefa.
+- O branch sai do branch de destino atualizado, e cada PR traz uma tarefa. Um PRD implementado de uma vez conta como uma, com um commit por fatia.
 - A descrição mostra o que mudou, a área de cada mudança, a prova com o comando e a saída, e o que ficou fora do escopo.
 - Se mudou um prompt ou outro texto que um modelo lê, mostre o texto novo e a medida de antes e depois, se houver.
 - PRD e spec que ficam fora do git são privados: conte o comportamento com as suas palavras, sem link para eles.

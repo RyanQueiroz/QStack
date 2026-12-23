@@ -1,6 +1,6 @@
 ---
 name: escrever-prd
-description: Constrói um PRD junto com o usuário, numa conversa em rodadas que traz ideias e referências, explica o que ele precisa saber para decidir, pergunta o que ele quer com uma recomendação em cada pergunta e registra as decisões no documento. Use quando o usuário pedir PRD, quiser pensar, explorar ou planejar uma funcionalidade ou produto, trouxer uma ideia ainda vaga, ou quiser revisar um PRD que existe. Para detalhar uma fatia que já está decidida, use qstack:escrever-spec.
+description: Constrói ou revisa um PRD com o usuário, em rodadas de perguntas com recomendação, e registra as decisões. Use quando ele pedir PRD, quiser explorar ou planejar uma funcionalidade ou produto, ou trouxer uma ideia ainda vaga. Para detalhar o que já está decidido, use qstack:escrever-spec.
 argument-hint: "[tema ou ideia]"
 ---
 
@@ -38,6 +38,21 @@ Cada pergunta é numerada e traz:
 - **o que está em jogo,** numa frase. Se a decisão pede um conceito que ele talvez não conheça, explique com um exemplo do dia a dia de quem usa o produto antes de perguntar;
 - **as opções,** com a consequência de cada uma;
 - **a sua recomendação e o motivo,** escrita de modo que um "sim" a aceite.
+
+A rodada é lida na tela, muitas vezes no celular, e respondida item por item. Por isso, cada parte fica no seu bloco, com uma linha em branco entre eles, porque quebra de linha simples some ao renderizar:
+
+```markdown
+### 1. <a pergunta, em uma frase curta>
+
+<O que está em jogo, em uma ou duas frases, com um exemplo do dia a dia de quem usa o produto.>
+
+- **a)** <opção e consequência>
+- **b)** <opção e consequência>
+
+**Recomendo b:** <motivo, em uma frase>.
+```
+
+Opção nunca divide a linha com outra opção. Pergunta de sim ou não dispensa a lista e fica com o contexto e a recomendação.
 
 Veja uma rodada em [references/exemplo-rodada.md](references/exemplo-rodada.md). Termine a mensagem nas perguntas e espere a resposta. O usuário pode responder curto, como "1 sim, 2 b, 3 não sei".
 
@@ -82,7 +97,7 @@ Ao escrever:
 
 A conversa acaba quando nenhuma decisão que muda o desenho está em aberto ou assumida em silêncio, ou quando o usuário disser que basta. Nesse caso, o que faltou vai para "Perguntas abertas".
 
-Mostre o resumo do que foi combinado: o problema, o que será feito, o que ficou fora e a primeira fatia. Pergunte se é isso. Só com o "sim" o estado muda de rascunho para aprovado. Depois ofereça a spec da primeira fatia. As outras esperam a vez, porque spec escrita cedo descreve um código que já mudou.
+Mostre o resumo do que foi combinado: o problema, o que será feito, o que ficou fora e as fatias. Pergunte se é isso. Só com o "sim" o estado muda de rascunho para aprovado. O próximo passo é a spec, com `qstack:escrever-spec`. Ela cobre o PRD inteiro, a não ser que o usuário queira ir uma fatia por vez.
 
 ## Quando o usuário não está na conversa
 

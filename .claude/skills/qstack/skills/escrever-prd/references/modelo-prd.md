@@ -34,7 +34,7 @@ Estado: rascunho | aprovado | encerrado · Atualizado em AAAA-MM-DD
 
 | # | O que a pessoa passa a conseguir | Área | Depende de | Estado |
 | --- | --- | --- | --- | --- |
-| 1 | <comportamento visível> | <parte do sistema que muda> | <nada ou #n> | sem spec, <caminho da spec> ou pronta |
+| 1 | <comportamento visível> | <parte do sistema que muda> | <nada ou #n> | a fazer, com spec, bloqueada ou pronta |
 
 ## Perguntas abertas
 

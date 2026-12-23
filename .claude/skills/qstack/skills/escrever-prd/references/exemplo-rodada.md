@@ -16,17 +16,29 @@ Caso inventado, para mostrar o tom e a densidade. O produto é um aplicativo de 
 
 Eu começaria pelo A e ligaria o B quando a lista acertar.
 
-**1. O que é "parou de usar"?**
-Quem entra todo dia e falta sete dias sumiu. Quem entra uma vez por mês, não. Por isso, um número fixo de dias erra com os dois.
-a) Dias fixos, iguais para todos. b) Comparado com o ritmo da própria pessoa.
-Recomendo **b**: chama menos gente à toa.
+### 1. O que é "parou de usar"?
 
-**2. O que conta como sucesso?**
-a) A pessoa respondeu. b) A pessoa voltou a usar em 14 dias. c) Menos cancelamento no trimestre.
-Recomendo **b**. Resposta não é volta, e cancelamento demora a aparecer e muda por outros motivos.
+Quem entra todo dia e falta sete dias sumiu. Quem entra uma vez por mês, não.
 
-**3. Quem está com pagamento atrasado entra?**
+- **a)** Dias fixos, iguais para todos. É simples, mas erra com os dois.
+- **b)** Comparado com o ritmo da própria pessoa. Precisa de algumas semanas de histórico.
+
+**Recomendo b:** chama menos gente à toa.
+
+### 2. O que conta como sucesso?
+
+A pessoa pode responder "vou voltar sim" e não aparecer.
+
+- **a)** Ela respondeu. Dá para ver no mesmo dia, mas resposta não é volta.
+- **b)** Ela voltou a usar em 14 dias.
+- **c)** Menos cancelamento no trimestre. Demora a aparecer e muda por outros motivos.
+
+**Recomendo b:** mede a volta, e em duas semanas já se sabe.
+
+### 3. Quem está com pagamento atrasado fica de fora?
+
 Falar de saudade com quem deve pode constranger, e a pessoa pode ter parado por isso.
-Recomendo deixar de fora nesta versão. Pode ser?
+
+**Recomendo que sim,** nesta versão.
 
 A forma da mensagem fica para a próxima rodada, porque depende da 1 e do caminho que você escolher.
