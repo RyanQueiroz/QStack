@@ -54,7 +54,7 @@ Janela: 2026-10-23 a 2026-12-22. Atualizado pela etapa 1 da skill `doctor`. A da
 | [C] | 2026-11-17 | [Using a "chaos loop" to harden the Claude Docs launch](https://claude.dev/blog/chaos-loop-claude-docs-launch/) | F6, F7 |
 | [V] | 2026-11-16 | [How the Claude Code team thinks about verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/) | F5, F8 a F10 |
 | [S] | 2026-11-13 | [Building strong safety evaluations](https://www.anthropic.com/engineering/building-strong-safety-evaluations) | F13 |
-| [E] | 2026-11-09 | [Which Claude model should you build with?](https://claude.dev/blog/which-claude-model-should-you-build-with/) | Nada a aproveitar: escolha de modelo, que as skills deixam para a sessão |
+| [E] | 2026-11-09 | [Which Claude model should you build with?](https://claude.dev/blog/which-claude-model-should-you-build-with/) | Nada a aproveitar: escolha de modelo, que as skills deixam para a sessão. A exceção é a `battle-royale`, com os três modelos que o usuário escolheu |
 | [F] | 2026-11-09 | [Safely scaling multi-agent teams with Claude Fable 5.2](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/) | Nada a aproveitar: segurança de times com centenas de agentes |
 | [A] | 2026-11-06 | [The components of agent memory](https://www.anthropic.com/engineering/components-of-agent-memory) | Nada a aproveitar: nenhuma skill daqui grava memória |
 | docs | sem data | [Prompting best practices](https://platform.claude.com/docs/pt-BR/build-with-claude/prompt-engineering/claude-prompting-best-practices) | E3, E4, F3 |

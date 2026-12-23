@@ -20,7 +20,7 @@ echo "$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")/docs
 
 Documento fora do git é privado: o conteúdo dele também fica fora de issue, PR e commit.
 
-Mudança pequena, que se descreve em uma frase, não precisa de spec. Implemente direto.
+Mudança pequena, que se descreve em uma frase e se desfaz sem esforço, não precisa de spec. Implemente direto.
 
 ## Antes de escrever
 
@@ -28,12 +28,25 @@ Leia o PRD da fatia e o código que ela toca: quem chama, o que já existe pront
 
 O que faltar e mudar o comportamento, pergunte. Lacuna que você preenche calado volta como retrabalho, porque quem implementa não sabe que era palpite.
 
+## Desenhe antes de escrever
+
+O tamanho da mudança escolhe a skill. Meça a fatia, e não o tema inteiro.
+
+- **Grande: `qstack:battle-royale`.** Basta uma destas: atravessa três ou mais partes do sistema, converte ou apaga dado já gravado, quebra um contrato que alguém de fora do repositório usa, ou sai caro desfazer.
+- **O resto: `qstack:architect`.** Se as duas formas que ela esboçar empatarem, passe para a `battle-royale`.
+
+Parte é o que alguém poderia mudar sozinho, como pedidos, cobrança ou notificações. A tela, a rota e a consulta de um mesmo recurso contam como uma. Campo novo e opcional não conta como mudança em dado gravado.
+
+A `battle-royale` roda três modelos e um juiz, e só compensa quando errar a forma sai caro. Mande para ela o desenho, e não a spec: peça os tipos, os contratos, as fronteiras e quem é dono de cada dado, e passe o caminho do PRD e o do código que você acabou de ler.
+
+Nos dois casos, a forma escolhida entra na seção "Desenho" da spec, com a descartada e o motivo.
+
 ## O que escrever
 
 Copie [references/modelo-spec.md](references/modelo-spec.md). Há um exemplo preenchido em [references/exemplo-spec.md](references/exemplo-spec.md), que mostra a densidade, não a forma obrigatória.
 
 - **Escreva o que o código não conta.** O que se acha com uma busca fica de fora: a cópia na spec envelhece e passa a mentir.
-- **Descreva o comportamento, e deixe o caminho para quem implementa.** Passo numerado só quando a ordem protege algo, como uma migração que copia antes de apagar.
+- **Descreva o comportamento e o desenho escolhido, e deixe o resto do caminho para quem implementa.** Passo numerado só quando a ordem protege algo, como uma migração que copia antes de apagar.
 - **Restrição vem com o motivo.** "Mantenha as chaves do corpo do `POST /pedidos`: sem uma delas, a API recusa a inclusão" ensina mais que uma proibição em maiúsculas.
 - **Obrigatório se escreve como obrigatório.** "Se possível" e "tente" são lidos como permissão para não fazer.
 - **Aponte por caminho e símbolo:** `src/pedidos/cancelar.ts` (`cancelarPedido`). Número de linha muda a cada commit.

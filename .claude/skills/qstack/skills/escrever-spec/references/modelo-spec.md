@@ -21,6 +21,12 @@ Conferida no código em AAAA-MM-DD, commit <hash>
 | --- | --- |
 | <caso> | <resultado> |
 
+## Desenho
+
+<Os tipos, contratos e fronteiras que ficam valendo, e quem é dono de cada dado.>
+
+Descartado: <a outra forma>, porque <motivo>.
+
 ## Restrições
 
 - <restrição>, porque <motivo>.

@@ -33,6 +33,13 @@ Quando a transportadora adia uma entrega, quem comprou recebe uma mensagem com o
 | Duas consultas seguidas mostram a mesma data nova | Um aviso |
 | A pessoa desligou as notificações | Nenhum envio, e o atraso aparece na tela do pedido |
 
+## Desenho
+
+- `mudancasDoRastreio` passa a devolver também os adiamentos: `{ pedidoId, dataAnterior, dataNova }`. Pedidos é dono das datas.
+- Notificações recebe a lista, junta por pessoa e envia. É dona de quem já foi avisado.
+
+Descartado: gravar `avisadoEm` no pedido, porque pedidos passaria a conhecer cada tipo de aviso que existir.
+
 ## Restrições
 
 - O envio passa pela fila que já existe, porque o serviço de e-mail recusa mais de dez chamadas por segundo.
