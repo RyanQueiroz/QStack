@@ -1,6 +1,29 @@
 # Avisos de terceiros
 
-As skills `architect`, `battle-royale` e `bro` são adaptações, em português e para o Claude Code, das skills `architect`, `arena` e `bro` do [pstack](https://github.com/cursor/plugins/tree/main/pstack), distribuído sob a licença abaixo.
+O QStack usa partes do [pstack](https://github.com/cursor/plugins/tree/main/pstack), distribuído sob a licença abaixo.
+
+## Adaptadas
+
+As skills `architect`, `bro`, `ketchup` e `ketchup-video` são adaptações, em português e para o Claude Code, das skills de mesmo nome.
+
+## Copiadas
+
+Vieram, em inglês, do [espelho de backnotprop](https://github.com/backnotprop/pstack), no commit `8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7`:
+
+- **skills:** `arena`, `automate-me`, `benchmark-checklist`, `blast-radius`, `correct`, `create-formal-verification-skill`, `create-verification-skill`, `figure-it-out`, `how`, `in-your-own-words`, `interrogate`, `maintain-formal-verification-skill`, `maintain-verification-skill`, `make-bot-ui`, `no-comments`, `no-prose`, `q-help` (era `poteto-help`), `q-mode` (era `poteto-mode`), `principle-attack-the-premise`, `principle-boundary-discipline`, `principle-build-the-lever`, `principle-encode-lessons-in-structure`, `principle-exhaust-the-design-space`, `principle-experience-first`, `principle-explain-the-number`, `principle-fix-root-causes`, `principle-foundational-thinking`, `principle-guard-the-context-window`, `principle-laziness-protocol`, `principle-make-operations-idempotent`, `principle-migrate-callers-then-delete-legacy-apis`, `principle-minimize-reader-load`, `principle-model-the-domain`, `principle-never-block-on-the-human`, `principle-outcome-oriented-execution`, `principle-prove-it-works`, `principle-redesign-from-first-principles`, `principle-separate-before-serializing-shared-state`, `principle-sequence-verifiable-units`, `principle-subtract-before-you-add`, `principle-test-behavior-not-implementation`, `principle-type-system-discipline`, `recall`, `reflect`, `reframe`, `setup-pstack`, `sharpen`, `show-me-your-work`, `statechart`, `swarm`, `tdd`, `teach`, `technical-writing`, `typescript-best-practices`, `unslop`, `why`;
+- **agentes:** `q-agent` (era `poteto-agent`) e `comment-sicko`;
+- **documentos:** `docs/guide/` e `docs/harness/`, menos `docs/harness/qstack.md`, que é do QStack.
+
+O que mudou na cópia:
+
+- `poteto-mode`, `poteto-agent` e `poteto-help` viraram `q-mode`, `q-agent` e `q-help`, no nome e em todo texto que os cita. Os scripts mantêm o nome interno antigo;
+- `q-mode/SKILL.md` ganhou a linha que manda ler `docs/harness/qstack.md`;
+- a `arena` pode ser chamada por outra skill e pelo pedido do usuário. No Claude Code, ela e a `interrogate` usam Fable, Opus e Sonnet, com o Opus de juiz da `arena`, porque o Gemini não existe ali. `setup-pstack` e `docs/harness/claude-code.md` seguem o mesmo;
+- o prefixo dos comandos virou `qstack:` em `q-help`, `docs/guide/01-setup.md` e `docs/harness/claude-code.md`;
+- os links para arquivos que não vieram foram trocados, em `q-help` e `docs/guide/07-overnight.md`;
+- ficaram de fora os `agents/openai.yaml`, que só servem ao Codex, os testes dos scripts, as imagens do guia e a automação `benny`, que só roda no Cursor.
+
+## Licença
 
 ```text
 MIT License

@@ -40,4 +40,4 @@ Sem o `/goal`, a corrida segue do mesmo jeito. Ele só religa a sessão que paro
 
 ## Retomar
 
-Leia o `andamento.md`, a spec e o `git log` do branch. Se eles discordam, vale o que o código e os testes mostram. Rode a prova da última fatia pronta antes de seguir, porque fatia quebrada embaixo estraga as de cima. Continue do que está em "Agora".
+Leia de novo o [q-mode](../../q-mode/SKILL.md) e [o que muda nele aqui](../../../docs/harness/qstack.md), porque o resumo da conversa não guarda as regras. Depois leia o `andamento.md`, a spec e o `git log` do branch. Se eles discordam, vale o que o código e os testes mostram. Rode a prova da última fatia pronta antes de seguir, porque fatia quebrada embaixo estraga as de cima. Continue do que está em "Agora".
