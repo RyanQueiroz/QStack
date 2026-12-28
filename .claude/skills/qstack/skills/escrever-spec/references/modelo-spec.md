@@ -32,6 +32,7 @@ Descartado: <a outra forma>, porque <motivo>.
 **Contexto e restrições**
 
 - <fato ou restrição só desta fatia>, porque <motivo>.
+- Protótipo: <o que rodou e o que mostrou>. <Tire a linha se não houve.>
 
 **Segurança:** <quem passa a ler ou gravar o quê, e onde fica a trava. Ou: "não muda quem lê nem quem grava".>
 
@@ -43,5 +44,6 @@ Descartado: <a outra forma>, porque <motivo>.
 
 - [ ] <teste que prova o comportamento, com o nome do arquivo>: `<comando>`
 - [ ] <o comportamento visto com o sistema rodando: na tela, na resposta da API, no dado gravado ou na saída do comando>
+- [ ] <só quando mexe com velocidade ou volume: a métrica, o número de hoje e o que reprova>: `<comando que mede>`
 
 **Espera o usuário:** <conta real, aprovação ou pergunta sem resposta, com a recomendação. Tire a linha se não houver.>

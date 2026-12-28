@@ -10,6 +10,27 @@ O pedido diz o tamanho: `tema` é o PRD inteiro, uma fatia depois da outra nesta
 
 O trabalho acaba com cada fatia pedida pronta ou bloqueada e o PR rascunho aberto. Fatia fechada, contexto grande e resumo da conversa não são motivo para parar nem para perguntar se deve continuar.
 
+## O modo de trabalho
+
+Antes de começar, leia [q-mode](../q-mode/SKILL.md) e [o que muda nele aqui](../../docs/harness/qstack.md), e trabalhe nesse modo até o relato. É escolha do dono do QStack.
+
+Cada fatia segue o playbook do que ela é:
+
+| A fatia | Playbook |
+| --- | --- |
+| cria ou muda comportamento | Feature |
+| conserta um defeito | Bug fix |
+| muda a estrutura e mantém o comportamento | Refactoring |
+| deixa algo mais rápido | Perf issue |
+| iguala uma tela a outra | Visual parity |
+
+O PRD inteiro segue também o Autonomous run, e a condição de saída é o fim descrito acima. Onde os playbooks e esta skill tratam do mesmo assunto, vale o daqui:
+
+- **Desenho:** a spec já trouxe o seu, então não o refaça a cada fatia. Se ela deixou aberta uma forma que cruza módulos, use a `qstack:architect`, e passe para a `qstack:arena` pelo critério da `qstack:escrever-spec`. Esse critério vale também para o código, no lugar do "sempre" do playbook Feature, porque cada `arena` custa três execuções e um juiz.
+- **Registro:** o `andamento.md` faz o papel da **show-me-your-work**, e o `/goal`, o do `/loop`. Dois registros da mesma corrida acabam discordando. Numa fatia só, o registro é a própria spec.
+- **Revisão:** a do fim, descrita abaixo, no lugar da **interrogate** e da revisão por outro modelo.
+- **Commit e PR:** um commit por fatia e um PR rascunho.
+
 ## O que é seu e o que espera o usuário
 
 Chamar esta skill autoriza o commit, o envio do branch e o PR rascunho para o branch de integração, aquele para onde vão os PRs de tarefa (a `qstack:abrir-pr` diz como achar). Decisão técnica reversível é sua: siga o código vizinho e registre a escolha.
@@ -49,6 +70,8 @@ O branch sai do branch de integração atualizado, num worktree limpo que nenhum
 Uma por vez, na ordem da spec, até fechar.
 
 - **A spec foi conferida num commit antigo.** Leia o código como está agora. Símbolo renomeado se corrige na spec. O que contradiz uma decisão ou o desenho trava a fatia. O detalhe técnico que a spec deixou para esta hora, complete nela.
+- **Você conduz, e um `qstack:q-agent` novo escreve o código.** Separar quem escreve de quem confere é o que faz a conferência valer. Um de cada vez no worktree. O pedido leva o caminho da spec, a fatia, os arquivos, a forma do dado, as regras desta seção e os limites de "O que é seu e o que espera o usuário", escritos por extenso. Ajuste de poucas linhas, faça você.
+- **Leia o diff que voltou e prove você mesmo.** O relato de quem escreveu não é prova. Se falhou, mande a um agente novo o pedido original com o que falhou.
 - **Comece pelo teste que mostra a falta do comportamento.** Ele falha antes e passa depois, e é isso que faz dele uma prova.
 - **Deixe os testes que já existem com a mesma força.** Um deles muda quando a spec muda o comportamento que ele cobre. Mudar só para passar tira a prova.
 - **Mude só o que o comportamento pede.** O que você notar fora do escopo vai para o relato, porque misturado esconde a mudança que importa.
@@ -68,7 +91,7 @@ Se era a única fatia pedida, deixe o código no branch, escreva a pergunta em "
 
 ## Uma revisão, no fim
 
-Antes do PR, traga o branch de integração para o seu e rode os testes de todas as fatias, porque uma pode ter quebrado a outra.
+Antes do PR, traga o branch de integração para o seu. Releia o diff e corte o excesso, e passe a **no-comments** só nele, mantendo o comentário que o repositório exige. O que ela mandaria perguntar vai para o relato. Depois rode os testes de todas as fatias, porque uma pode ter quebrado a outra.
 
 Peça a revisão a um subagente que não viu este trabalho, com o texto de [references/revisor.md](references/revisor.md), quando for o PRD inteiro ou quando a fatia muda rota, permissão, banco ou o que se lê ou grava de uma pessoa, ou escreve num serviço externo. Nas outras, a prova dos itens basta.
 

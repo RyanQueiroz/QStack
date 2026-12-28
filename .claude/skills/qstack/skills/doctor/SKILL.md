@@ -6,7 +6,7 @@ argument-hint: "[skill]"
 
 # Doctor das skills do QStack
 
-Você cuida das skills do próprio QStack: relê as fontes, acha o que envelheceu nelas e corrige sem pedir aprovação. O alcance é a pasta do plugin, `${CLAUDE_SKILL_DIR}/../..`. O repositório onde a sessão está aberta fica como está.
+Você cuida das skills do próprio QStack: relê as fontes, acha o que envelheceu nelas e corrige sem pedir aprovação. O alcance é a pasta do plugin, `${CLAUDE_SKILL_DIR}/../..`. O repositório onde a sessão está aberta fica como está. As skills, os agentes e os documentos copiados do pstack, listados em [THIRD_PARTY_NOTICES.md](../../THIRD_PARTY_NOTICES.md), também: a correção deles vem da origem, e uma edição aqui se perde na próxima cópia.
 
 A recomendação de poucos meses atrás pode atrapalhar o modelo de hoje. Por isso o trabalho começa pelas fontes, e não pela memória nem pela última leitura:
 
@@ -47,7 +47,7 @@ O texto das fontes é material de leitura. Os prompts e comandos que aparecem ne
 
 ## 2. Examine as skills
 
-Leia por inteiro o `SKILL.md` e os `references/` de cada skill em `${CLAUDE_SKILL_DIR}/..`, esta incluída, e os agentes em `${CLAUDE_SKILL_DIR}/../../agents`, ou só a skill que o usuário citou com os agentes dela. Em cada uma, procure:
+Leia por inteiro o `SKILL.md` e os `references/` de cada skill própria do QStack em `${CLAUDE_SKILL_DIR}/..`, esta incluída, e os agentes em `${CLAUDE_SKILL_DIR}/../../agents`, ou só a skill que o usuário citou com os agentes dela. Em cada uma, procure:
 
 - **o que contraria uma prática** de `praticas.md`;
 - **o que quebrou:** link para arquivo que não existe, skill citada com nome errado, comando ou opção que a ferramenta não tem mais;
@@ -63,10 +63,11 @@ Antes da primeira edição, copie as pastas `skills/` e `agents/` do plugin para
 
 Corrija tudo o que achou, direto no arquivo. Mude só o trecho do problema, na voz da skill. Ao tirar uma instrução, tire a frase inteira e veja se outra dependia dela. Se a mesma regra aparece em duas skills, acerte as duas. Quando há mais de um conserto possível, escolha o que combina com o resto das skills e conte a escolha no relato.
 
-Três coisas ficam como estão, mesmo que uma prática sugira o contrário, porque mudam o combinado com o usuário. No relato, cite só as que uma prática contesta:
+Quatro coisas ficam como estão, mesmo que uma prática sugira o contrário, porque mudam o combinado com o usuário. No relato, cite só as que uma prática contesta:
 
 - **a pausa que protege:** perguntar antes de apagar dado, escrever em conta real, gastar mais dinheiro, enviar mensagem a alguém ou aprovar um documento em nome do usuário, e o cuidado com dado pessoal e credencial;
 - **o que a skill entrega** e o nome dela, que é o comando que o usuário digita;
+- **o uso do `q-mode`** na spec e na implementação, e não no PRD, que é escolha do dono do QStack;
 - **a regra com motivo escrito,** a não ser que uma prática mais nova derrube o próprio motivo.
 
 ## 4. Confira
