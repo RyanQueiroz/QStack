@@ -57,9 +57,9 @@ Se o tema também não está lá, procure nos outros worktrees (`git worktree li
 
 Se existe `andamento.md` na pasta da spec, a corrida começou antes: siga "Retomar" em [references/corrida.md](references/corrida.md). Numa fatia só, continue do primeiro item sem marca.
 
-Junte numa mensagem só o que falta para ir até o fim, com a sua recomendação e cada opção na sua linha, como [neste exemplo](../escrever-prd/references/exemplo-rodada.md), e espere a resposta. Se não falta nada, comece.
+Junte numa mensagem só o que falta para ir até o fim, com a sua recomendação e cada opção na sua linha, como [neste exemplo](../escrever-spec/references/exemplo-rodada.md), e espere a resposta. Se não falta nada, comece.
 
-- **Aprovação:** do PRD que ainda é rascunho e da spec que o usuário não viu. Se falta spec, escreva com `qstack:escrever-spec` antes desta mensagem, já com as suas recomendações. O que ela mandaria perguntar ou mostrar entra aqui. A pergunta que ficar sem resposta trava só a fatia dela. Spec em rascunho que ele mandou implementar está aprovada.
+- **Aprovação:** da spec que o usuário não viu, com a lista das fatias. O PRD não traz estado nem fatias: os dois ficam na spec. Se ela falta, escreva com `qstack:escrever-spec` antes desta mensagem, já com as suas recomendações. O que ela mandaria perguntar ou mostrar entra aqui. A pergunta que ficar sem resposta trava só a fatia dela. Spec em rascunho que ele mandou implementar está aprovada.
 - **Dependência:** a fatia pedida precisa de outra que não está pronta. Pergunte se faz as duas.
 - **Uso:** o que a prova vai gastar ou ocupar. Por exemplo, conversa de teste com modelo pago, suíte inteira demorada, porta que outra sessão usa ou conta de teste. O que ele não liberar vai para "Espera o usuário".
 
@@ -79,7 +79,7 @@ Uma por vez, na ordem da spec, até fechar.
 - **Os itens são o contrato com o usuário: só a marca muda.** Caso novo que você descobriu pode entrar, e vai no relato. Item que parece errado vira pergunta em "Espera o usuário", e não um item mais fácil.
 - **O que só impede provar não segura a fatia,** como testar na conta real de um serviço. Prove com simulação e deixe para o usuário o que fazer e o que observar.
 
-Com os tipos e o lint sem erro novo, feche: um commit que cita `Fatia <n>`, no padrão de mensagem do repositório, o envio do branch e a fatia pronta na spec e no PRD. No PRD inteiro, atualize também o `andamento.md`, escreva a tabela dele na conversa e comece a próxima fatia na mesma resposta.
+Com os tipos e o lint sem erro novo, feche: um commit que cita `Fatia <n>`, no padrão de mensagem do repositório, o envio do branch e a fatia pronta na spec. No PRD inteiro, atualize também o `andamento.md`, escreva a tabela dele na conversa e comece a próxima fatia na mesma resposta.
 
 ## Quando uma fatia trava
 

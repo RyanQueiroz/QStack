@@ -1,104 +1,95 @@
 ---
 name: escrever-prd
-description: Constrói ou revisa um PRD com o usuário, em rodadas de perguntas com recomendação, e registra as decisões. Use quando ele pedir PRD, quiser explorar ou planejar uma funcionalidade ou produto, ou trouxer uma ideia ainda vaga. Para detalhar o que já está decidido, use qstack:escrever-spec.
+description: Ajuda o usuário a transformar uma ideia em PRD, com o problema, as métricas de sucesso e o que fica fora, a partir de práticas e modelos do Lenny's Podcast e da Lenny's Newsletter. Use quando ele pedir ou quiser revisar um PRD ou 1-pager, ou quando um plano já conversado virar documento. Para pesquisar, estudar e decidir o que construir, use qstack:planejar. Para detalhar como construir, use qstack:escrever-spec.
 argument-hint: "[tema ou ideia]"
 ---
 
-# Construir um PRD com o usuário
+# Writing Product Requirement Documents
 
-O usuário chega com uma ideia, muitas vezes pela metade. Ele quer sair com um PRD em que acredita e entendendo mais do assunto do que quando entrou. O documento é o registro dessa conversa: um PRD escrito sem ela só devolve o pedido dele com mais palavras.
+Define clear problems and bounded solutions to maximize team velocity and creative output.
 
-O PRD responde por que fazer, para quem e o que é sucesso. O como fica na spec.
+Help the user with writing product requirement documents using insights from 14 guests and posts across Lenny's Podcast and Newsletter.
 
-## 1. Estude antes da primeira pergunta
+## How to Help
 
-Pergunta que o repositório responde gasta a paciência de quem decide. Antes de falar, descubra:
+1. **Drafting the core problem** - Assist in articulating a concise problem statement that is agnostic of any specific solution.
+2. **Establishing success metrics** - Help define specific, measurable outcomes that will act as a filter for future feature requests.
+3. **Defining project boundaries** - Guide the user through narrowing fuzzy requests into a bounded concept using shaping techniques.
+4. **Reviewing for clarity** - Audit existing drafts for brevity, readability, and technical awareness to prevent micromanagement.
 
-- **o que já existe:** o código que o tema toca, a arquitetura e os dados disponíveis. Documento arquivado ou encerrado conta como era antes;
-- **o que já foi decidido:** PRD do mesmo tema ou vizinho. Se houver um do mesmo tema, a conversa atualiza esse;
-- **como outros resolvem:** produtos parecidos, o que os serviços externos envolvidos permitem, erros conhecidos. Pesquise na web quando o assunto vai além do repositório, e guarde a fonte.
+## Core Principles
 
-## 2. Abra com o que você entendeu e com ideias
+### Design for functional prototyping
+Jenny Wen: "We used to go off and make this two-year, five-year, 10-year vision even. Now it becomes a vision that's three to six months out, and isn't necessarily creating this beautiful deck, sometimes just creating a prototype that points people in the right direction."
 
-A primeira resposta traz, nesta conversa e em linguagem simples:
+Design should focus on short term functional prototyping rather than static long term planning to keep up with AI driven engineering speeds.
 
-- **o que você entendeu do pedido,** em duas ou três frases, com o problema que parece estar por trás dele;
-- **o que você descobriu** que muda a conversa: algo que já existe pronto, um limite de um serviço externo, um número medido;
-- **dois ou três caminhos realmente diferentes,** cada um com o que a pessoa ganha, o custo e o risco. Inclua o menor que já resolveria e, se houver, um que o usuário não pediu e que talvez valha mais. Diga qual você escolheria e por quê;
-- **a primeira rodada de perguntas.**
+### Shape project boundaries early
+Ryan Singer: "What we need to do in a shaping session is we come out with some kind of diagram where engineers, product and design, they're saying, "We understand that." So the first thing is we are not going to start something unless we can see the end from the beginning."
 
-Ideia sua aparece como ideia, e fato de fora aparece com a fonte. O usuário precisa saber o que é opinião.
+Use high intensity collaborative sessions with design and engineering to create a shared understanding of boundaries before development begins.
 
-## 3. Pergunte em rodadas
+### Center documents on the problem
+From "Examples and templates of 1-Pagers and PRDs": "Problem-oriented: They crystallize the problem being solved in a few strong sentences—ideally near the top of the document—to focus the brainpower of every teammate in the same direction."
 
-As decisões dependem umas das outras. Em cada rodada, pergunte as que já dá para responder e deixe para a próxima as que dependem delas. Quatro ou cinco por rodada é o que se responde bem de uma vez. Comece pelo que mais muda o desenho: para quem é, qual dor resolve, o que é sucesso.
+A successful PRD starts with a clearly defined problem and specific success metrics to ensure the team aligns on the why before the what.
 
-Cada pergunta é numerada e traz:
+### Force clarity through brevity
+From "My favorite product management templates": "A reminder of how valuable it is to keep these to one page, at least to start"
 
-- **o que está em jogo,** numa frase. Se a decisão pede um conceito que ele talvez não conheça, explique com um exemplo do dia a dia de quem usa o produto antes de perguntar;
-- **as opções,** com a consequência de cada uma;
-- **a sua recomendação e o motivo,** escrita de modo que um "sim" a aceite.
+Limiting initial project documents to a single page forces the team to stay focused on core goals and helps prevent early complexity.
 
-A rodada é lida na tela, muitas vezes no celular, e respondida item por item. Por isso, cada parte fica no seu bloco, com uma linha em branco entre eles, porque quebra de linha simples some ao renderizar:
+### Document to move from chaos to clarity
+Melanie Perkins: "So we have this concept of chaos to clarity and every idea starts in the chaos side, and then you have to work all the way to the other side, which is clarity. And so chaos can be an idea, it can be a problem, it can be a philosophy or a belief."
 
-```markdown
-### 1. <a pergunta, em uma frase curta>
+Writing down abstract ideas is the essential first step to transforming amorphous concepts into actionable projects.
 
-<O que está em jogo, em uma ou duas frases, com um exemplo do dia a dia de quem usa o produto.>
+### Avoid creative micromanagement
+From "Five habits of highly annoying product managers": "There’s a fine line between articulating the important details of a project spec and spending three pages explaining one button. This annoying habit can apply to both the beginning of a project, telling designers and engineers exactly how a feature needs to work, and also at the end when you spec out each feature for days."
 
-- **a)** <opção e consequência>
-- **b)** <opção e consequência>
+Over specifying features stifles the creativity of engineers and designers. Documentation should facilitate conversation rather than replace it.
 
-**Recomendo b:** <motivo, em uma frase>.
-```
+### Automate technical writing with AI
+From "How AI will impact product management": "Describe what you want in human language, get an 80% complete draft, refine it, and then ship. This is already happening with tools like ChatPRD."
 
-Opção nunca divide a linha com outra opção. Pergunta de sim ou não dispensa a lista e fica com o contexto e a recomendação.
+Use AI tools to generate the majority of technical documentation so product managers can focus on the final refinement and strategic nuance.
 
-Veja uma rodada em [references/exemplo-rodada.md](references/exemplo-rodada.md). Termine a mensagem nas perguntas e espere a resposta. O usuário pode responder curto, como "1 sim, 2 b, 3 não sei".
+## Templates & Frameworks
 
-O que é fato, você procura. O que é decisão, ele toma. "Não sei" é resposta: explique melhor, sugira o jeito mais barato de descobrir ou registre em "Perguntas abertas". "Decide você" também é: siga a sua recomendação e marque a decisão como proposta sua.
+- **Lenny's 1-Pager Template** (Examples and templates of 1-Pagers and PRDs) - Lenny's personal template used anytime he starts a new project
+- **5 Elements of a Great 1-Pager/PRD** (Examples and templates of 1-Pagers and PRDs) - An evaluation rubric for what makes a product spec effective, used both for writing and reviewing PRDs
+- **AI Prompt: Write a PRD** (Product manager is an unfair role. So work unfairly.) - A ChatGPT prompt template (GPT-4o and up) for drafting a PRD by dictating context via speech-to-text.
+- **Breadboarding and Fat Marker Sketching** (Ryan Singer) - Two collaboration techniques for shaping sessions that are more detailed than wireframes but less polished than Figma — designed to communicate the idea clearly
+- **Technical PM Questions for PRDs and Feature Work** (Become a more technical product manager) - Questions PMs should ask when writing PRDs or working on features to demonstrate technical awareness and improve collaboration
+- **Five Attributes of a Strong Problem Statement** (A Three-Step Framework For Solving Problems 👌) - Criteria for evaluating whether a problem statement is well-crafted, used when writing the Problem section of the 1-pager.
+- **PRD Review Checklist (derived from Lenny's critiques)** (Examples and templates of 1-Pagers and PRDs) - A checklist derived from Lenny's evaluation of the four real-world examples, identifying common pitfalls to check for
+- **Duolingo One-Pager Template** (How Duolingo builds product) - The template Duolingo uses for early-stage product review one-pagers to get feedback on feature ideas
 
-## 4. Desafie o que ficou frouxo
+See `references/artifacts.md` for the full list with details.
 
-Concordar com tudo não ajuda quem vai gastar semanas construindo. A cada resposta, procure:
+## Questions to Help Users
 
-- **a palavra que quer dizer duas coisas.** "Cliente" é a empresa que contrata ou a pessoa que usa? Proponha um termo só e use-o dali em diante;
-- **o caso que quebra a regra.** Invente uma situação concreta: duas pessoas na mesma conta, o cliente que cancelou ontem, o plano sem aquela função, o serviço externo fora do ar;
-- **a contradição** com o código, com outro PRD ou com o que ele disse antes. Mostre as duas coisas e pergunte qual vale;
-- **a solução no lugar do problema.** Se ele pede uma tela, pergunte o que a pessoa faria com ela;
-- **o que ninguém vai usar.** Se não há dor nem número por trás de uma parte, diga isso e sugira cortar.
+- "What is the single most important problem this project is solving for the user?"
+- "What specific metrics will we use to determine if this project is a success?"
+- "Which features or tasks are explicitly out of scope for this version?"
+- "Have we gathered feedback from engineering on the technical constraints yet?"
+- "How much time are we willing to spend on this problem before we move on?"
+- "Is this document brief enough that the entire team will actually read it?"
 
-Discorde com o motivo e uma alternativa. Se ele mantiver a escolha, registre com o motivo dele e siga em frente.
+## Common Mistakes to Flag
 
-## 5. Registre enquanto conversa
+- **Using the word just** - It undermines the expertise of engineers and risks burning them out on unrealistic promises of quick fixes.
+- **Premature high fidelity mocks** - It anchors the team to a specific solution before they have fully explored the problem space or technical constraints.
+- **Ignoring non-goals** - Failing to establish what you are not building leads to scope creep and loss of focus on the primary problem.
+- **Waterfall handoffs** - Excluding designers and engineers from early planning creates inefficiencies and misses opportunities for innovation.
 
-Crie o rascunho quando as primeiras decisões fecharem, a partir de [references/modelo-prd.md](references/modelo-prd.md), e atualize-o a cada rodada. Assim nada se perde se a sessão cair, e ele vê o documento tomar forma. Ao abrir cada rodada seguinte, conte em poucas linhas o que ficou decidido.
+## Deep Dive
 
-É um arquivo por tema, no lugar onde o repositório já guarda PRD. Sem lugar definido, use `docs/prd/<tema>.md` e pergunte ao usuário, uma vez, se a pasta entra no git ou fica só na máquina.
+For all 24 sourced insights from 14 guests, see `references/guest-insights.md`
 
-Se `git check-ignore docs/prd/x.md` responder, a pasta está fora do git e só existe no checkout principal. A partir de qualquer worktree, ela é:
+## No QStack
 
-```bash
-echo "$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")/docs/prd"
-```
-
-Documento fora do git é privado: o conteúdo dele também fica fora de issue, PR e commit.
-
-Ao escrever:
-
-- **Decisão vem com o motivo.** É ele que permite a quem implementa acertar um caso que o texto não previu.
-- **O que é proposta sua fica marcado** até o usuário confirmar.
-- **Número tem data e origem.** Sem medição, escreva "ainda não medido".
-- **Fatia é vertical:** ao terminar, alguém vê um comportamento novo funcionando. Diga a área do sistema que cada uma toca, com os nomes que o repositório usa.
-- **Tamanho de uma a três páginas.** Rota, coluna, nome de arquivo e caso de teste vão para a spec.
-- **Nada sobre modelo, esforço ou jeito de o agente trabalhar.** Isso é escolha de quem abre a sessão.
-
-## 6. Feche
-
-A conversa acaba quando nenhuma decisão que muda o desenho está em aberto ou assumida em silêncio, ou quando o usuário disser que basta. Nesse caso, o que faltou vai para "Perguntas abertas".
-
-Mostre o resumo do que foi combinado: o problema, o que será feito, o que ficou fora e as fatias. Pergunte se é isso. Só com o "sim" o estado muda de rascunho para aprovado. O próximo passo é a spec, com `qstack:escrever-spec`. Ela cobre o PRD inteiro, a não ser que o usuário queira ir uma fatia por vez.
-
-## Quando o usuário não está na conversa
-
-Escreva o rascunho com a melhor leitura, marque cada escolha como proposta e deixe em "Perguntas abertas" as perguntas que faria, na ordem em que mudam o desenho.
+- **Língua:** converse e escreva na língua do usuário.
+- **Plano:** se a `qstack:planejar` já deixou um em `docs/planos/<tema>.md`, parta dele e não pergunte de novo o que está decidido. Leve para o PRD o problema, o que fazer e o que ficou fora. O desenho técnico continua no plano, com o caminho dele no fim do PRD.
+- **Modelo:** o de `references/artifacts.md` que servir ao caso. Muitos ali são só um link para o Google Docs. Se o usuário não escolher, use o "1-Pager Project Template", que traz as seis seções escritas. Não acrescente estado, fatias nem desenho técnico: isso é da `qstack:escrever-spec`, que lê o PRD em qualquer modelo.
+- **Lugar:** um arquivo por tema, onde o repositório já guarda PRD. Sem lugar definido, use `docs/prd/<tema>.md` e pergunte ao usuário, uma vez, se a pasta entra no git. Se `git check-ignore docs/prd/x.md` responder, ela está fora do git: grave no checkout principal, em `$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")/docs/prd`, e mantenha o conteúdo fora de issue, PR e commit.
