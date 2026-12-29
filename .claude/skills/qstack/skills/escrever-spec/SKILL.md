@@ -28,7 +28,7 @@ Documento fora do git é privado: o conteúdo dele também fica fora de issue, P
 
 ## 2. Leia o PRD e rastreie
 
-O PRD da `qstack:escrever-prd` é curto e fala do problema, em um de vários modelos. A spec se adapta a ele: não o reescreva nem peça que ele mude de formato. Procure o sentido, e não o título da seção:
+O PRD da `qstack:escrever-prd` fala do problema e das regras do produto, em um de vários modelos. A spec se adapta a ele: não peça que ele mude de formato, e só acrescente nele a regra de produto que o usuário decidir na etapa 3. Procure o sentido, e não o título da seção:
 
 | No PRD | Na spec |
 | --- | --- |
@@ -40,7 +40,7 @@ O PRD da `qstack:escrever-prd` é curto e fala do problema, em um de vários mod
 
 Se a `qstack:planejar` deixou um plano do tema em `docs/planos/`, leia também: ele traz o que foi decidido, o que foi descartado e as fontes. O que o usuário decidiu ali vale. O que está como proposta, confira no código.
 
-O que o PRD não diz, como caso de borda, permissão ou ordem de entrega, é trabalho seu, e não defeito dele.
+O que o PRD não diz se divide em dois. O que só quem programa percebe, como contrato, concorrência ou ordem de entrega, é trabalho seu. O que quem usa perceberia, como quem pode fazer, o que conta como venda ou o que aparece quando falta saldo, é regra de produto e vai para a etapa 3.
 
 Siga o que o PRD toca até o fim: quem chama, quem guarda o dado, o que já existe pronto, os testes que cobrem. Use a **how** na parte que você não conhece, a **why** quando a mudança desfaz uma escolha antiga e a **blast-radius** quando ela mexe em código que muitos usam.
 
@@ -51,7 +51,7 @@ Rode o que confirma o comportamento de hoje, porque nome de função não é pro
 Junte o que falta de todas as fatias e separe pelo jeito de resolver:
 
 - **Um experimento responde:** faça o protótipo, pelo playbook [Prototype](../q-mode/playbooks/prototype.md), fora do repositório. O que você rodou e o que viu entra na spec.
-- **Só o usuário responde:** é decisão de produto, conta ou acesso. Pergunte numa rodada só, com recomendação e cada opção na sua linha, como [neste exemplo](references/exemplo-rodada.md).
+- **Só o usuário responde:** é decisão de produto, conta ou acesso. Pergunte numa rodada só, com recomendação e cada opção na sua linha, como [neste exemplo](references/exemplo-rodada.md). As regras de produto pequenas vão juntas, numa lista que ele confirma de uma vez. Com a resposta, escreva a regra no PRD, junto da capacidade dela, para o PRD continuar explicando o produto sozinho.
 - **É técnica e se desfaz:** decida, e escreva a escolha na spec. Lacuna preenchida calada volta como retrabalho, porque quem implementa não sabe que era palpite.
 
 A pergunta que ficar sem resposta vai para "Espera o usuário", na fatia dela. Quando quem chamou foi a `qstack:implementar`, escreva já com as suas recomendações e deixe as perguntas para a mensagem única dela.
@@ -96,8 +96,9 @@ Deixe de fora modelo, nível de esforço, número de subagentes e lembretes como
 
 1. Confira que cada caminho, símbolo e comando citado existe neste commit.
 2. Entregue a um `qstack:q-agent` novo só o caminho da spec e o pedido "sem implementar nem mudar arquivo, liste as dúvidas e as suposições que você faria". Confira cada uma no código e responda na própria spec o que for falta de informação.
-3. Corte o que não muda uma decisão de quem implementa, e passe o texto pela **technical-writing** e pela **unslop**.
+3. Releia os comportamentos e os casos de borda procurando regra que quem usa perceberia. Cada uma está no PRD ou em "Espera o usuário".
+4. Corte o que não muda uma decisão de quem implementa, e passe o texto pela **technical-writing** e pela **unslop**.
 
-O estado, da spec e de cada fatia, fica só na spec: o PRD não muda. Ela nasce `rascunho` e termina assim o seu trabalho. Ela vira `aprovada` quando o usuário diz que sim ou pede para implementá-la.
+O estado, da spec e de cada fatia, fica só na spec, e não no PRD. Ela nasce `rascunho` e termina assim o seu trabalho. Ela vira `aprovada` quando o usuário diz que sim ou pede para implementá-la.
 
-No relato, diga o que a spec entrega, com a lista das fatias em ordem, porque o usuário as vê aqui pela primeira vez. Diga também o que você decidiu, o que um protótipo mostrou e o que ainda depende do usuário.
+No relato, diga o que a spec entrega, com a lista das fatias em ordem, porque o usuário as vê aqui pela primeira vez. Diga também o que você decidiu, o que um protótipo mostrou, o que entrou no PRD e o que ainda depende do usuário.
