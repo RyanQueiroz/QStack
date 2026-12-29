@@ -1,0 +1,13 @@
+{
+  "name": "qstack",
+  "description": "Skills em português para planejar, especificar, implementar e revisar funcionalidades em qualquer repositório.",
+  "owner": { "name": "Ryan Queiroz" },
+  "plugins": [
+    {
+      "name": "qstack",
+      "source": "./.claude/skills/qstack",
+      "description": "Planejamento com pesquisa, PRD, desenho, spec, implementação até o PR, arena, ketchup, doctor, teste de agente de conversa e o q-mode com as outras skills do pstack.",
+      "category": "development"
+    }
+  ]
+}
