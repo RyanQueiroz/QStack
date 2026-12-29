@@ -12,7 +12,7 @@ Vieram, em inglês, do [espelho de backnotprop](https://github.com/backnotprop/p
 
 - **skills:** `arena`, `automate-me`, `benchmark-checklist`, `blast-radius`, `correct`, `create-formal-verification-skill`, `create-verification-skill`, `figure-it-out`, `how`, `in-your-own-words`, `interrogate`, `maintain-formal-verification-skill`, `maintain-verification-skill`, `make-bot-ui`, `no-comments`, `no-prose`, `q-help` (era `poteto-help`), `q-mode` (era `poteto-mode`), `principle-attack-the-premise`, `principle-boundary-discipline`, `principle-build-the-lever`, `principle-encode-lessons-in-structure`, `principle-exhaust-the-design-space`, `principle-experience-first`, `principle-explain-the-number`, `principle-fix-root-causes`, `principle-foundational-thinking`, `principle-guard-the-context-window`, `principle-laziness-protocol`, `principle-make-operations-idempotent`, `principle-migrate-callers-then-delete-legacy-apis`, `principle-minimize-reader-load`, `principle-model-the-domain`, `principle-never-block-on-the-human`, `principle-outcome-oriented-execution`, `principle-prove-it-works`, `principle-redesign-from-first-principles`, `principle-separate-before-serializing-shared-state`, `principle-sequence-verifiable-units`, `principle-subtract-before-you-add`, `principle-test-behavior-not-implementation`, `principle-type-system-discipline`, `recall`, `reflect`, `reframe`, `setup-pstack`, `sharpen`, `show-me-your-work`, `statechart`, `swarm`, `tdd`, `teach`, `technical-writing`, `typescript-best-practices`, `unslop`, `why`;
 - **agentes:** `q-agent` (era `poteto-agent`) e `comment-sicko`;
-- **documentos:** `docs/guide/` e `docs/harness/`, menos `docs/harness/qstack.md`, que é do QStack.
+- **documentos:** `docs/guide/` e `docs/harness/`, menos `docs/harness/qstack.md` e `docs/harness/codex.md`, que são do QStack.
 
 O que mudou na cópia:
 
@@ -21,7 +21,12 @@ O que mudou na cópia:
 - a `arena` pode ser chamada por outra skill e pelo pedido do usuário. No Claude Code, ela e a `interrogate` usam Fable, Opus e Sonnet, com o Opus de juiz da `arena`, porque o Gemini não existe ali. `setup-pstack` e `docs/harness/claude-code.md` seguem o mesmo;
 - o prefixo dos comandos virou `qstack:` em `q-help`, `docs/guide/01-setup.md` e `docs/harness/claude-code.md`;
 - os links para arquivos que não vieram foram trocados, em `q-help` e `docs/guide/07-overnight.md`;
-- ficaram de fora os `agents/openai.yaml`, que só servem ao Codex, os testes dos scripts, as imagens do guia e a automação `benny`, que só roda no Cursor.
+- as skills que citam ferramenta do Cursor ganharam a linha que aponta para `docs/harness/codex.md`, e a `q-help`, o parágrafo sobre o Codex. A linha e os `agents/openai.yaml` são postos pelo `scripts/codex.py` do repositório: rode-o depois de cada cópia nova;
+- ficaram de fora os testes dos scripts, as imagens do guia e a automação `benny`, que só roda no Cursor.
+
+## Consultado
+
+O suporte ao Codex segue o caminho do [pstack-claude](https://github.com/michael-denyer/pstack-claude), de Michael Denyer, também MIT: um tronco só de skills, com um mapeamento e a política de cada skill. O texto daqui é próprio.
 
 ## Licença
 

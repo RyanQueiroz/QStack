@@ -30,7 +30,7 @@ Quando a pasta está no git, ele vai no mesmo commit da fatia. O hash fica de fo
 
 ## Manter a corrida viva
 
-O `/goal` mantém o Claude Code trabalhando até uma condição ser cumprida, e é o usuário quem digita. Entregue a linha depois que ele responder às perguntas do começo, porque ligada antes ela empurra o trabalho sem a resposta. Quem confere a condição lê apenas a conversa, sem abrir arquivo, e é por isso que a tabela vai na resposta.
+O `/goal` mantém a sessão trabalhando até uma condição ser cumprida, e é o usuário quem digita. Entregue a linha depois que ele responder às perguntas do começo, porque ligada antes ela empurra o trabalho sem a resposta. Quem confere a condição lê apenas a conversa, sem abrir arquivo, e é por isso que a tabela vai na resposta.
 
 ```text
 /goal Siga a skill qstack:implementar para o tema <tema>, até a última tabela de andamento mostrar toda fatia como pronta ou bloqueada, a revisão do fim ter acontecido e o link do PR rascunho, ou o nome do branch enviado se não há onde abrir PR, estar na conversa. Fatia pronta sem prova na tabela não conta.
