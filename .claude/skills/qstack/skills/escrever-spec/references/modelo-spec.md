@@ -7,7 +7,9 @@ Conferida no código em AAAA-MM-DD, commit <hash>
 
 - <decisão, restrição, regra de segurança ou fato de um serviço externo que o código não conta, com o motivo>
 
-<A ordem em que as fatias serão feitas, só quando difere da tabela do PRD, e por quê.>
+Medida de sucesso: <a do PRD, e de onde sai o número. Tire a linha se o PRD não traz nenhuma.>
+
+<A ordem em que as fatias serão feitas, só quando não é a da numeração, e por quê.>
 
 ## Desenho
 

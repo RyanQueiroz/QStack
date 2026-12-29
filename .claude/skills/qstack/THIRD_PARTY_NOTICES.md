@@ -1,6 +1,6 @@
 # Avisos de terceiros
 
-O QStack usa partes do [pstack](https://github.com/cursor/plugins/tree/main/pstack), distribuído sob a licença abaixo.
+O QStack usa partes do [pstack](https://github.com/cursor/plugins/tree/main/pstack) e uma skill do [lenny-skills](https://github.com/RefoundAI/lenny-skills), cada um com a sua licença abaixo.
 
 ## Adaptadas
 
@@ -28,12 +28,46 @@ O que mudou na cópia:
 
 O suporte ao Codex segue o caminho do [pstack-claude](https://github.com/michael-denyer/pstack-claude), de Michael Denyer, também MIT: um tronco só de skills, com um mapeamento e a política de cada skill. O texto daqui é próprio.
 
-## Licença
+## Licença do pstack
 
 ```text
 MIT License
 
 Copyright (c) 2026 Lauren Tan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Lenny skills
+
+A `escrever-prd` é a `writing-prds` do [lenny-skills](https://github.com/RefoundAI/lenny-skills), da Refound AI, no commit `13598cc54e09399bc1bc1398b0fca284110efb2f`. O texto em inglês e os arquivos de `references/` são os originais. O que mudou:
+
+- o nome e a descrição, em português;
+- saiu a lista "Related Skills", que cita skills que não vieram;
+- entrou a seção "No QStack", com a língua, o modelo padrão e o lugar do arquivo.
+
+A licença MIT abaixo cobre a estrutura e a organização das skills. Segundo a origem, o conteúdo é de Lenny Rachitsky e dos convidados do [Lenny's Podcast](https://www.lennyspodcast.com/) e da [Lenny's Newsletter](https://www.lennysnewsletter.com/), usado com atribuição.
+
+```text
+MIT License
+
+Copyright (c) 2025 Refound AI
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

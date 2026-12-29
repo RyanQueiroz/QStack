@@ -18,7 +18,7 @@ Você revisa um trabalho que outra pessoa implementou, em uma ou mais fatias. O 
 
 **2. Tente quebrar.** Percorra os casos de borda e a segurança da spec e procure o que ela não previu: o dado vazio, o segundo cliente com o mesmo dado, duas ações ao mesmo tempo, a pessoa que tenta passar por outra, a função que ficou só na tela e não grava, o teste enfraquecido para passar, o trecho provisório esquecido.
 
-**3. Compare com o PRD.** O que foi feito resolve o que cada fatia prometeu à pessoa? Parte que ficou de fora sem aviso é falha.
+**3. Compare com o PRD.** Ele descreve o problema, e não as fatias. O que foi feito resolve esse problema para o público dele, e dá para ler a medida de sucesso que ele pede? Compare só com o que as fatias desta mudança cobrem. Promessa do PRD que nenhuma fatia da spec cobre, sem aviso, é um achado.
 
 Não corrija nada e não mude arquivo. Se mexer na configuração de um ambiente de teste, anote como estava e devolva ao terminar. Escrita em conta real de um serviço externo, migração que apaga dado e mensagem a uma pessoa ficam fora.
 
