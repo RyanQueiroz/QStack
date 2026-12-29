@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Q help
 
+In Codex, read [the Codex mapping](../../docs/harness/codex.md) first.
+
 Answer the user's question about pstack, hand them a prompt they can send, and link the file the answer came from. For a help question, don't start the work. The user asked how, and a pstack run spends real tokens, so let them send the prompt.
 
 A message that asks for work, such as "use pstack to fix this bug", is not a help question. Read [`q-mode`](../q-mode/SKILL.md), do the work under it, and mention once that a Custom Mode keeps it on.
@@ -45,7 +47,9 @@ If cost is the worry, say where the tokens go and how to spend fewer. pstack spe
 
 pstack is built for Cursor, and it also installs in Claude Code with `/plugin marketplace add cursor/plugins`, then `/plugin install pstack@cursor-plugins`. There, each command takes a `qstack:` prefix, such as `/qstack:q-mode`. The [Claude Code adapter](../../docs/harness/claude-code.md) maps the Cursor names, and a step that needs a Cursor-only feature, such as Bugbot or Automations, is skipped with a one-line note.
 
-This mirror's skills also work in other harnesses (Claude Code, Codex, Pi, OpenCode, and others) through `npx skills add backnotprop/pstack`. The Harness section of [`q-mode`](../q-mode/SKILL.md) maps Cursor's subagent, question, transcript, and settings paths to the harness's own. Custom Modes and `/loop` are Cursor features.
+In Codex, install QStack as a plugin and type `$qstack:q-mode`. The [Codex mapping](../../docs/harness/codex.md) has the commands, the models, and the sandbox limits.
+
+This mirror's skills also work in other harnesses (Pi, OpenCode, and others) through `npx skills add backnotprop/pstack`. The Harness section of [`q-mode`](../q-mode/SKILL.md) maps Cursor's subagent, question, transcript, and settings paths to the harness's own. Custom Modes and `/loop` are Cursor features.
 
 ## Start a task with `/q-mode`
 

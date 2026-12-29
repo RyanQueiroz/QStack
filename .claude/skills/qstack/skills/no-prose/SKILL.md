@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # No prose
 
+In Codex, read [the Codex mapping](../../docs/harness/codex.md) first.
+
 Audit unstructured agent-facing text in scope, replace enforceable rules with executable code, types, lints, or tests, and keep only prose that proves its value under blinded ablation.
 
 Scope defaults to the repository root, or to the directories and files the caller names.

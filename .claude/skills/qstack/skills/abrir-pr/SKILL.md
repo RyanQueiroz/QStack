@@ -5,6 +5,8 @@ description: Abre ou atualiza um PR seguindo as regras do repositório e trata o
 
 # Abrir um PR
 
+No Codex, veja antes a parte Sandbox de [codex.md](../../docs/harness/codex.md), que diz o que ele bloqueia.
+
 ## Descubra as regras do repositório
 
 Cada repositório tem as suas, e parte delas não está escrita. Antes de abrir, saiba responder:

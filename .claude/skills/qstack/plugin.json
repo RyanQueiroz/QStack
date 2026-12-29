@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qstack",
+  "description": "Skills para qualquer repositório: PRD, desenho, spec, implementação do PRD inteiro ou de uma fatia, PR, subir a aplicação e testar agente de conversa.",
+  "repository": "https://github.com/RyanQueiroz/QStack",
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/codex-hooks.json",
+      "interface": {
+        "displayName": "QStack",
+        "shortDescription": "Do PRD ao PR, com prova de cada item",
+        "longDescription": "Constrói o PRD com você, escreve a spec e implementa até o PR rascunho. A arena compara três modelos na mesma tarefa, a ketchup põe você em dia com a conversa, e o q-mode e as outras skills do pstack dão o modo de trabalho.",
+        "category": "Developer Tools",
+        "defaultPrompt": [
+          "Use $qstack:escrever-prd para planejar uma funcionalidade comigo.",
+          "Use $qstack:escrever-spec para detalhar o PRD.",
+          "Use $qstack:implementar para levar a spec até o PR rascunho."
+        ]
+      }
+    }
+  }
+}

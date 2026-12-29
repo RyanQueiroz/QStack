@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Show me your work
 
+In Codex, read [the Codex mapping](../../docs/harness/codex.md) first.
+
 Keep one canonical log.
 
 ## The format

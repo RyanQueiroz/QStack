@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # No comments
 
+In Codex, read [the Codex mapping](../../docs/harness/codex.md) first.
+
 Spawn Comment Sicko. Act on accepted findings.
 
 Defer to Comment Sicko's fresh perspective.

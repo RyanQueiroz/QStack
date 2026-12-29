@@ -1,0 +1,3 @@
+# Gerado por scripts/codex.py a partir do SKILL.md. Não edite.
+policy:
+  allow_implicit_invocation: false

@@ -1,8 +1,10 @@
 # Q-mode no QStack
 
-O `q-mode` é o `poteto-mode` do pstack, que foi escrito para o Cursor. Este arquivo diz o que muda aqui e vale por cima dele, dos playbooks e das skills copiadas. Os nomes do Cursor se traduzem por [claude-code.md](claude-code.md).
+O `q-mode` é o `poteto-mode` do pstack, que foi escrito para o Cursor. Este arquivo diz o que muda aqui e vale por cima dele, dos playbooks e das skills copiadas. Os nomes do Cursor se traduzem por [claude-code.md](claude-code.md) no Claude Code e por [codex.md](codex.md) no Codex.
 
 ## Nomes
+
+No Claude Code. No Codex, pule esta parte: vale a de [codex.md](codex.md).
 
 - **Skill:** a tool `Skill` recusa quase todas as do pstack. Abra `skills/<nome>/SKILL.md` deste plugin e siga. Para o usuário digitar, é `/qstack:<nome>`.
 - **Agente:** `qstack:q-agent` e `qstack:comment-sicko`.
@@ -16,7 +18,7 @@ O `q-mode` é o `poteto-mode` do pstack, que foi escrito para o Cursor. Este arq
 | **Opening a PR** | `qstack:abrir-pr` diz o branch de destino, o formato, o CI e o que é privado. O PR nasce pronto para revisão, a não ser que a skill em uso mande abrir rascunho |
 | **`/deslop`** | releia o diff e corte o excesso |
 | **`control-ui`, `control-cli`** | suba o app com `qstack:subir-aplicacao` e use o navegador ou o terminal da sessão |
-| modelo de outro fornecedor | outro modelo do Claude, e diga isso no relato |
+| modelo de outro fornecedor | outro modelo do fornecedor da sessão, e diga isso no relato |
 
 ## Quem vence
 

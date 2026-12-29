@@ -5,6 +5,8 @@ description: Sobe a aplicação do repositório na máquina, com todos os proces
 
 # Subir a aplicação
 
+No Codex, veja antes a parte Sandbox de [codex.md](../../docs/harness/codex.md), que diz o que ele bloqueia.
+
 A aplicação só funciona com todos os processos de pé e do mesmo checkout. O que falta nem sempre dá erro: sem o processo que executa a fila, por exemplo, a tela abre e carrega para sempre.
 
 ## 1. Liste os processos
@@ -35,7 +37,7 @@ A lista está pronta quando cada serviço citado no `.env.example`, ou na config
 
 Cada processo da lista responde: a porta aceita conexão, o worker aparece em `ps` e o log dele não mostra erro. Depois abra uma tela que dependa de todos. Página inicial de pé não prova que o resto está.
 
-No relato, diga o endereço, o que está rodando e o que ficou de fora. Se custou descobrir um passo que não está escrito, ofereça registrá-lo no `CLAUDE.md` do repositório.
+No relato, diga o endereço, o que está rodando e o que ficou de fora. Se custou descobrir um passo que não está escrito, ofereça registrá-lo no `CLAUDE.md` ou no `AGENTS.md`, o que o repositório usar.
 
 ## Porta ocupada
 

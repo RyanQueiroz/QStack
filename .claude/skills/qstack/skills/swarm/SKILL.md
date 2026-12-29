@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Swarm
 
+In Codex, read [the Codex mapping](../../docs/harness/codex.md) first.
+
 ## Start
 
 Open a todolist with one entry per phase before launching anything.
