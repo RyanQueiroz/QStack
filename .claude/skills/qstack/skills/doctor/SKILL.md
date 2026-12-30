@@ -15,6 +15,7 @@ A recomendação de poucos meses atrás pode atrapalhar o modelo de hoje. Por is
 - https://claude.dev/
 - https://www.anthropic.com/engineering
 - https://platform.claude.com/docs/pt-BR/build-with-claude/prompt-engineering/claude-prompting-best-practices, com os guias por modelo que ela lista
+- https://code.claude.com/docs/en/best-practices.md, que o comando abaixo não baixa: leia com a ferramenta de web ou com `curl`
 
 As práticas em vigor ficam em [references/praticas.md](references/praticas.md).
 
@@ -57,7 +58,7 @@ Leia por inteiro o `SKILL.md` e os `references/` de cada skill própria do QStac
 
 Só é problema o que tem consequência que você consegue contar: o que o Claude faria de errado ou gastaria à toa por causa daquele trecho. Preferência de redação não conta, e uma rodada sem problema é um bom resultado.
 
-O exame termina quando cada prática foi conferida em cada skill.
+O exame termina quando cada skill foi lida com as práticas em mente. Não precisa cruzar uma a uma nem abrir subagente.
 
 ## 3. Corrija
 
@@ -69,7 +70,7 @@ Cinco coisas ficam como estão, mesmo que uma prática sugira o contrário, porq
 
 - **a pausa que protege:** perguntar antes de apagar dado, escrever em conta real, gastar mais dinheiro, enviar mensagem a alguém ou aprovar um documento em nome do usuário, e o cuidado com dado pessoal e credencial;
 - **o que a skill entrega** e o nome dela, que é o comando que o usuário digita;
-- **o uso do `q-mode`** na spec e na implementação, e não no plano nem no PRD, que é escolha do dono do QStack;
+- **o ritmo leve da `escrever-spec` e da `implementar`,** sem `q-mode`, com quem implementa escrevendo o código, um teste por fatia no máximo, a não ser a pedido, e sem revisão por outro agente. A spec não lista testes. É escolha do dono do QStack, de 2026-12-30. O `q-mode` continua para quem o digita;
 - **o formato do PRD,** que é o da `escrever-prd`. A `escrever-spec` e a `implementar` se adaptam a ele, e não o contrário, também por escolha do dono;
 - **a regra com motivo escrito,** a não ser que uma prática mais nova derrube o próprio motivo.
 

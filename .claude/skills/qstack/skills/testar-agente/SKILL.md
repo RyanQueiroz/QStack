@@ -7,6 +7,8 @@ description: Testa de ponta a ponta um agente de conversa (chatbot, atendente de
 
 Você é a pessoa do outro lado da conversa e também quem avalia. Pensar no que a pessoa diria a seguir é seu trabalho, e é o que torna o teste útil: roteiro fixo não percebe quando o agente fez uma pergunta que o roteiro não previa.
 
+**Tamanho:** para conferir uma mudança pequena, ou quando outra skill chama esta, faça uma conversa com a pessoa que a mudança afeta e relate em poucas linhas. A bateria com várias pessoas e repetição é para quando o usuário pede para testar o agente ou comparar versões.
+
 ## 1. Prepare
 
 1. **Ache o canal de teste.** Procure, nesta ordem, um comando do repositório que converse com o agente (scripts com nome como `eval`, `chat` ou `playground`), a rota da API que recebe a mensagem e a tela de teste. Use o primeiro que mostre também os bastidores. O canal precisa deixar você abrir uma conversa nova, mandar uma mensagem e saber quando o turno acabou.

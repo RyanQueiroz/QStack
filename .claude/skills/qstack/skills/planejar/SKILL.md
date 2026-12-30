@@ -18,13 +18,13 @@ A proposta só vale mais que um palpite se partir de três lugares:
 - **Quem já resolveu isso.** Vá ao artigo original, à documentação oficial e ao relato de quem opera em produção. Post que resume os outros serve para achar a fonte, e não como fonte. Procure também quem tentou e se deu mal. Abra cada link que for citar e confirme que ele diz aquilo.
 - **O que o usuário trouxe.** Confira o material dele contra as fontes: o que se sustenta, o que está errado e, principalmente, o que ele não conta. O que falta num artigo costuma ser a parte difícil.
 
-Antes de responder, faça as quatro perguntas da **sharpen**: o que um profissional de ponta faria aqui que ninguém pediu, de que matéria-prima ele partiria, que método usaria e o que, fora você e o usuário, mostraria que deu certo. O alvo é ir mais fundo no que foi pedido, e não aumentar a lista de coisas a construir.
+O alvo é ir mais fundo no que foi pedido, e não aumentar a lista de coisas a construir. Pare de pesquisar quando a recomendação já se sustenta.
 
 Assunto com várias frentes independentes pode ir para subagentes em paralelo. Leia você mesmo as fontes que sustentam a recomendação.
 
 ## 2. Responda ensinando
 
-Veja a densidade em [references/exemplo-resposta.md](references/exemplo-resposta.md). A forma muda com a pergunta, mas estas partes aparecem:
+Veja a densidade em [references/exemplo-resposta.md](references/exemplo-resposta.md). Use as partes que a pergunta pede. Uma dúvida pontual pode precisar só da tese e do caso, e uma proposta inteira usa todas:
 
 - **A tese,** em uma ou duas frases: o que você faria e por quê.
 - **Um caso do produto dele,** do começo ao fim, com a conversa, a tela ou o número. Primeiro o caso, depois o conceito que ele mostra.

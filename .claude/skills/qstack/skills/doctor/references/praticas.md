@@ -1,6 +1,6 @@
 # Práticas em vigor para as skills
 
-Janela: 2026-10-23 a 2026-12-22. Atualizado pela etapa 1 da skill `doctor`. A data de cada prática é a da fonte mais recente que a sustenta. "docs" é página sem data de publicação, lida em 2026-12-22.
+Janela: 2026-10-31 a 2026-12-30. Atualizado pela etapa 1 da skill `doctor`. A data de cada prática é a da fonte mais recente que a sustenta. "docs" é página sem data de publicação, lida em 2026-12-22 ou, quando a tabela de fontes diz, em 2026-12-30.
 
 ## Como a skill é escrita
 
@@ -20,8 +20,8 @@ Janela: 2026-10-23 a 2026-12-22. Atualizado pela etapa 1 da skill `doctor`. A da
 | # | Prática | Por quê | O que procurar | Fonte |
 | --- | --- | --- | --- | --- |
 | F1 | Uma verificação no fim, contra um critério objetivo | O modelo já se confere, e repetir só acrescenta custo | "Confira duas vezes", revisão a cada passo. O Haiku 5.5 precisa que se peça uma checagem que rode de fato | [H] · 2026-12-08 |
-| F2 | Dizer quanto testar: o que mudou, uma vez; a suíte inteira, uma vez no fim ou no CI | O Opus 5.6 testa mais por conta própria e pode demorar | Pedido de teste sem dizer o tamanho | [O] · 2026-12-21 |
-| F3 | Dizer quando vale usar subagente, sem obrigar em toda tarefa e sem elenco de papéis | Delegação obrigatória repete trabalho e custa mais | "Sempre use um subagente", papéis que copiam cargos | [H], docs · 2026-12-08 |
+| F2 | Dizer quanto testar: o que mudou, uma vez; a suíte inteira, uma vez no fim ou no CI. Medir, comparar com o antigo e repetir teste que passou, só a pedido. Mudança arriscada, como migração, leva o que precisar | O Opus 5.6 testa mais por conta própria e pode demorar | Pedido de teste sem dizer o tamanho; um teste por linha da spec; suíte inteira a cada etapa | [O] · 2026-12-21 |
+| F3 | Dizer quando vale usar subagente, sem obrigar em toda tarefa e sem elenco de papéis. Vale para trabalho independente ao mesmo tempo, saída longa e revisão | Delegação obrigatória repete trabalho, custou 55% a mais no teste da Anthropic e não melhora a resposta. O novo agente começa relendo tudo | "Sempre use um subagente", um agente que escreve e outro que confere em cada etapa, papéis que copiam cargos | [H], [B], docs · 2026-12-08 |
 | F4 | Quem revisa é um contexto novo, aponta arquivo, linha e cenário de falha, e as rodadas têm limite | Quem escreveu não enxerga o próprio erro, e revisão sem fim não converge | Revisão pelo próprio autor, sem evidência ou sem limite de rodadas | [R], [O] · 2026-12-21 |
 | F5 | A mesma checagem falhou três vezes, chama uma pessoa | Nessa altura o caminho costuma estar errado | Laço de correção de teste ou de CI sem limite | [R], [P], [V] · 2026-12-16 |
 | F6 | Dizer antes quais decisões pedem aprovação, que são as difíceis de desfazer, e deixar o resto andar | Sem isso, o Claude para à toa ou passa do ponto | Aprovação para coisa reversível; ação sem volta sem aprovação | [C] · 2026-11-17 |
@@ -32,6 +32,8 @@ Janela: 2026-10-23 a 2026-12-22. Atualizado pela etapa 1 da skill `doctor`. A da
 | F11 | Limite de tempo, de turnos ou de tentativas aparece na skill e tem folga | Limite apertado faz o Claude parar antes do fim | Número sem margem ou sem o que fazer quando acaba | [H] · 2026-12-08 |
 | F12 | Aviso de outro agente é algo a conferir, não uma ordem | O Opus 5.6 pode parar por uma objeção que não procede | Skill que manda aplicar todo achado de um revisor | [O], guia do Opus 5.6 · 2026-12-21 |
 | F13 | Avaliação com perguntas de sim ou não, repetida, e com a falha do avaliador à vista | Nota única e rodada única escondem erro | Veredito sem critério, uma amostra só | [S] · 2026-11-13 |
+| F14 | A spec é curta: objetivo, motivo, fora do escopo e como provar. Quem implementa começa numa sessão nova, a partir dela | O modelo lê o código sozinho e acha caminho melhor que o ditado | Spec que copia o código ou o PRD, que lista passos ou que traz caso que não acontece | [H], [B], [O] · 2026-12-21 |
+| F15 | O revisor procura só o que afeta o resultado, e nem todo achado vira conserto | Quem é chamado para achar problema sempre acha algum, e consertar tudo cria camada e teste à toa | Revisor sem limite de assunto, conserto obrigatório de todo achado | [B], [R] · 2026-12-16 |
 
 ## Contradições resolvidas
 
@@ -45,9 +47,9 @@ Janela: 2026-10-23 a 2026-12-22. Atualizado pela etapa 1 da skill `doctor`. A da
 
 | Sigla | Data | Fonte | O que gerou |
 | --- | --- | --- | --- |
-| [O] | 2026-12-21 | [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) | E5, E7, F2, F4, F7, F12 |
-| [R] | 2026-12-16 | [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) | E1 a E5, E8, F4, F5, F8 a F10 |
-| [H] | 2026-12-08 | [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) | E2 a E6, F1, F3, F11 |
+| [O] | 2026-12-21 | [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) | E5, E7, F2, F4, F7, F12, F14 |
+| [R] | 2026-12-16 | [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) | E1 a E5, E8, F4, F5, F8 a F10, F15 |
+| [H] | 2026-12-08 | [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) | E2 a E6, F1, F3, F11, F14 |
 | [D] | 2026-12-08 | [Our PRs doubled every 45 days](https://claude.dev/blog/our-prs-doubled-every-45-days/) | Nada a aproveitar: como a Anthropic decide quais PRs dispensam revisor |
 | [G] | 2026-11-25 | [Migrating our Messages API to Rust](https://www.anthropic.com/engineering/migrating-api-to-rust) | F8, F9 |
 | [P] | 2026-11-24 | [A practical guide to shipping with Claude Code](https://claude.dev/blog/the-work-after-you-open-a-pr/) | F5, F10 |
@@ -57,6 +59,8 @@ Janela: 2026-10-23 a 2026-12-22. Atualizado pela etapa 1 da skill `doctor`. A da
 | [E] | 2026-11-09 | [Which Claude model should you build with?](https://claude.dev/blog/which-claude-model-should-you-build-with/) | Nada a aproveitar: escolha de modelo, que as skills deixam para a sessão. A exceção é a `arena`, que compara três modelos |
 | [F] | 2026-11-09 | [Safely scaling multi-agent teams with Claude Fable 5.2](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/) | Nada a aproveitar: segurança de times com centenas de agentes |
 | [A] | 2026-11-06 | [The components of agent memory](https://www.anthropic.com/engineering/components-of-agent-memory) | Nada a aproveitar: nenhuma skill daqui grava memória |
+| [B] | sem data, lida em 2026-12-30 | [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) | F3, F14, F15 |
+| docs | sem data, lida em 2026-12-30 | [Effort](https://platform.claude.com/docs/en/build-with-claude/effort) | Nada nas skills, por causa da E5. Para a sessão: o Opus 5.6 começa em `medium`, e o `xhigh` é para o caso difícil |
 | docs | sem data | [Prompting best practices](https://platform.claude.com/docs/pt-BR/build-with-claude/prompt-engineering/claude-prompting-best-practices) | E3, E4, F3 |
 | docs | sem data | [Guia do Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6) | E6, E7, F12 |
 | docs | sem data | Guias do [Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) e do [Haiku 5.5](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5), lidos em parte | E3, E6, E7, F1 |
