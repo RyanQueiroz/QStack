@@ -60,7 +60,7 @@ A `escrever-prd` é a `writing-prds` do [lenny-skills](https://github.com/Refoun
 
 - o nome e a descrição, em português;
 - saiu a lista "Related Skills", que cita skills que não vieram;
-- entrou a seção "No QStack", com a língua, o modelo padrão, o tamanho, o limite com a spec, a conferência e o lugar do arquivo.
+- entrou a seção "No QStack", com a língua, o modelo padrão, o tamanho, quem lê, um objetivo por PRD, o limite com a spec, as decisões do usuário e o lugar do arquivo.
 
 A licença MIT abaixo cobre a estrutura e a organização das skills. Segundo a origem, o conteúdo é de Lenny Rachitsky e dos convidados do [Lenny's Podcast](https://www.lennyspodcast.com/) e da [Lenny's Newsletter](https://www.lennysnewsletter.com/), usado com atribuição.
 

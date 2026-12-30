@@ -8,7 +8,7 @@
       "hooks": "./hooks/codex-hooks.json",
       "interface": {
         "displayName": "QStack",
-        "shortDescription": "Do PRD ao PR, com prova de cada item",
+        "shortDescription": "Do planejamento ao PR",
         "longDescription": "Pesquisa e planeja com você, escreve o PRD, a spec e implementa até o PR rascunho. A arena compara três modelos na mesma tarefa, a ketchup põe você em dia com a conversa, e o q-mode e as outras skills do pstack dão o modo de trabalho.",
         "category": "Developer Tools",
         "defaultPrompt": [

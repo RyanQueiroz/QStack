@@ -1,51 +1,36 @@
 # Spec: <tema>
 
-PRD: <caminho do PRD, ou "sem PRD"> · Estado: rascunho | aprovada | em andamento | pronta
+PRD: <caminho, ou "sem PRD"> · Estado: rascunho | aprovada | em andamento | pronta
 Conferida no código em AAAA-MM-DD, commit <hash>
 
-## Vale para todas as fatias
+**Objetivo:** <o que muda para quem, e por quê, em uma ou duas frases>
 
-- <decisão, restrição, regra de segurança ou fato de um serviço externo que o código não conta, com o motivo>
-
-Medida de sucesso: <a do PRD, e de onde sai o número. Tire a linha se o PRD não traz nenhuma.>
-
-<A ordem em que as fatias serão feitas, só quando não é a da numeração, e por quê.>
+**Fora do escopo:** <o que alguém acharia natural incluir>
 
 ## Desenho
 
-<Os tipos, contratos e fronteiras que ficam valendo, e quem é dono de cada dado.>
+<Os tipos, os contratos e quem é dono de cada dado. Só o que mais de uma fatia usa ou o que não pode ser diferente.>
 
-Descartado: <a outra forma>, porque <motivo>.
+- <restrição ou fato de fora do código>, porque <motivo>.
+
+<"Descartado: <outra forma>, porque <motivo>", só quando alguém tentaria de novo.>
 
 ## Fatia <n>: <o que a pessoa passa a conseguir>
 
-Área: <parte do sistema que muda> · Depende de: <nada ou #n> · Estado: a fazer | em andamento | bloqueada | pronta
+Depende de: <nada ou #n> · Estado: a fazer | em andamento | bloqueada | pronta
 
-**Comportamento**
+<O comportamento, em poucas frases ou itens. O que já está no PRD, cite pela seção.>
 
-- Dado <estado>, quando <ação>, então <resultado>.
+- <caso em que alguém competente erraria> → <resultado>
 
-**Casos de borda**
+**Começar por:** `<caminho>` (`<símbolo>`)
 
-| Caso | Resultado |
-| --- | --- |
-| <caso> | <resultado> |
+**Risco:** <o que não pode acontecer com dinheiro, dado gravado, permissão, concorrência ou migração. Tire a linha se não houver.>
 
-**Contexto e restrições**
+- [ ] **Pronto quando** <o que a pessoa vê funcionando>
 
-- <fato ou restrição só desta fatia>, porque <motivo>.
-- Protótipo: <o que rodou e o que mostrou>. <Tire a linha se não houve.>
+**Espera o usuário:** <pergunta ou aprovação, com a recomendação. Tire a linha se não houver.>
 
-**Segurança:** <quem passa a ler ou gravar o quê, e onde fica a trava. Ou: "não muda quem lê nem quem grava".>
+## Decidido no caminho
 
-**Fora do escopo:** <o que alguém poderia achar que entra>
-
-**Por onde começar:** `<caminho>` (`<símbolo>`): <por que importa>
-
-**Pronto quando**
-
-- [ ] <teste que prova o comportamento, com o nome do arquivo>: `<comando>`
-- [ ] <o comportamento visto com o sistema rodando: na tela, na resposta da API, no dado gravado ou na saída do comando>
-- [ ] <só quando mexe com velocidade ou volume: a métrica, o número de hoje e o que reprova>: `<comando que mede>`
-
-**Espera o usuário:** <conta real, aprovação ou pergunta sem resposta, com a recomendação. Tire a linha se não houver.>
+<Preenchido por quem implementa: a escolha que a próxima fatia ou o usuário precisa saber, com o motivo.>

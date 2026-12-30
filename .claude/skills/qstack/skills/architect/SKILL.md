@@ -16,6 +16,6 @@ Leve os casos de borda pelas duas formas antes de escolher, com a repetição e 
 
 Entregue a forma escolhida, com os tipos e quem é dono de cada dado, e a descartada com o motivo em uma frase.
 
-Passe para a skill `qstack:arena` quando as duas formas empatarem, ou quando errar sai caro: três ou mais partes do sistema, dado já gravado que precisa ser convertido, contrato que alguém de fora usa.
+Se as duas formas empatarem e errar sair caro, como em dado já gravado que precisa ser convertido ou contrato que alguém de fora usa, sugira ao usuário a skill `qstack:arena`. Ela roda três modelos e um juiz, então quem decide gastar é ele.
 
 O desenho continua aberto enquanto o código é escrito. Se o mesmo contorno aparecer pela segunda vez, a forma está errada: redesenhe em vez de remendar. Se o desenho está numa spec aprovada, mostre a mudança ao usuário antes.

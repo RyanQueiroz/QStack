@@ -19,7 +19,7 @@ Se o que está escrito e o que os PRs mostram não batem, pergunte ao usuário q
 
 ## Antes
 
-Rode o lint, os tipos e os testes da área mexida, se ainda não rodaram depois da última mudança. A suíte inteira fica para o CI. Se a mudança é arriscada e pede a suíte antes disso, como no banco ou em código que todos usam, rode-a uma vez e, se ela demora, avise o usuário antes de começar. Sem CI no repositório, rode a suíte inteira aqui.
+Rode o lint, os tipos e os testes da área mexida, se ainda não rodaram depois da última mudança. A suíte inteira fica para o CI. Se a mudança é arriscada e pede a suíte antes disso, como no banco ou em código que todos usam, rode-a uma vez e, se ela demora, avise o usuário antes de começar. Sem CI no repositório, rode a suíte inteira aqui, a não ser que ela já tenha passado depois da última mudança.
 
 ## O PR
 
